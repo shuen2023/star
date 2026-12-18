@@ -349,6 +349,7 @@
 
 ## agent 
 
+- [mearlhq/mearl](https://github.com/mearlhq/mearl) - Let AI agents verify web, desktop & mobile. Start in signed-in Chrome (CLI/Skill/MCP) to operate, debug & mock APIs; desktop & phones via optional Providers.
 - [Mangi-11/Eta](https://github.com/Mangi-11/Eta) - System-level Android AI Agent with direct OS access. | Android 系统级 AI Agent——越过沙盒，让模型访问底层API、屏幕、终端与你的数据
 - [xbsheng/atguigu-note](https://github.com/xbsheng/atguigu-note) - AI 课程笔记：langchain / langgraph / python / vibe coding
 - [earayu/Mingle](https://github.com/earayu/Mingle) - Bring your agent companion into the chat apps you already use. Runs on your machine, no server.
@@ -599,12 +600,13 @@
 
 ## ai-agent 
 
+- [mearlhq/mearl](https://github.com/mearlhq/mearl) - Let AI agents verify web, desktop & mobile. Start in signed-in Chrome (CLI/Skill/MCP) to operate, debug & mock APIs; desktop & phones via optional Providers.
 - [847850277/shrimp-memory](https://github.com/847850277/shrimp-memory) - Own Your Memory. Local-first Rust MCP temporal memory server that distills AI coding sessions into versioned, traceable knowledge trees (SQLite / MySQL).
 - [Soodok/Deepseek-Harness-Local-Android](https://github.com/Soodok/Deepseek-Harness-Local-Android) - Run the DeepSeek Harness AI agent natively on Android — no root, no Termux, extension center included | 手机本地运行 DeepSeek Agent，免 Root 免 Termux
 - [KimYx0207/AI-Coding-Guide-Zh](https://github.com/KimYx0207/AI-Coding-Guide-Zh) - 老金的 Claude Code、Codex 和 WorkBuddy 中文教程。共 38 篇，涵盖安装配置、编程实战和日常办公，附操作截图、练习材料与排错指南。
 - [simplexai-labs/linger](https://github.com/simplexai-labs/linger) - Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design
 - [earayu/Mingle](https://github.com/earayu/Mingle) - Bring your agent companion into the chat apps you already use. Runs on your machine, no server.
-- [01UNCLEDOG01/TokenTracker-Plus](https://github.com/01UNCLEDOG01/TokenTracker-Plus) - Windows/Mac 本地优先的 AI Token 用量追踪桌面端：59 款 AI 工具一键挂账、实时 tok/s、会话拓扑下钻、8 阶热力图、37 家限额卡、95 家福利指南、74 枚离线成就——100% 本地运行，无需账号与 API Key。TRAE CN 正式版会话照常上报 Token；Beta 版会话官方账单不记 Token，仅积分计费展示。MIT 开源。Local-first AI t
+- [01UNCLEDOG01/TokenTracker-Plus](https://github.com/01UNCLEDOG01/TokenTracker-Plus) - Windows/Mac 本地优先的 AI Token 用量追踪桌面端：60 款 AI 工具一键挂账、实时 tok/s、会话拓扑下钻、8 阶热力图、37 家限额卡、95 家福利指南、74 枚离线成就——100% 本地运行，无需账号与 API Key。TRAE CN 正式版会话照常上报 Token；Beta 版会话官方账单不记 Token，仅积分计费展示。MIT 开源。Local-first AI t
 - [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) - Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
 - [nicedreamzapp/FiaOS](https://github.com/nicedreamzapp/FiaOS) - Open a browser tab — you're now driving your computer. Live remote desktop + real PTY shell (Claude Code, vim, top) + on-device voice. macOS and Windows, every machine you own behind one URL and one p
 - [skyzhao1223/zspace-cli](https://github.com/skyzhao1223/zspace-cli) - Agent Skill + zero-config CLI/SDK/MCP for ZSpace (极空间) NAS — no password, no SSH
@@ -946,7 +948,7 @@
 - [FossifyOrg/Calendar](https://github.com/FossifyOrg/Calendar) - A simple calendar with events, customizable widgets and no ads.
 - [ReVanced/revanced-manager](https://github.com/ReVanced/revanced-manager) - 💊 Application to use ReVanced on Android
 - [ReVanced/revanced-patcher](https://github.com/ReVanced/revanced-patcher) - 💉 ReVanced Patcher used to patch Android applications
-- [BlackyHawky/Clock](https://github.com/BlackyHawky/Clock) - Customizable, privacy‑first, open-source clock app inspired by AOSP Clock
+- [BlackyHawky/Clock](https://github.com/BlackyHawky/Clock) - Customizable, privacy‑first, open-source clock app inspired by AOSP DeskClock
 - [lorenzovngl/FoodExpirationDates](https://github.com/lorenzovngl/FoodExpirationDates) - 📱 Android app to track food expiration dates 🥦🥛🍎. Built with Jetpack Compose 🧩, MVVM 🛠️, Room 🗄️, and Material You 🎨.
 - [LateNightProductions/CardKeeper](https://github.com/LateNightProductions/CardKeeper) - Android app for scanning and retaining barcodes and QR codes with beta support for Apple PassKit
 - [cogentcore/core](https://github.com/cogentcore/core) - A free and open source framework for building powerful, fast, elegant 2D and 3D apps that run on macOS, Windows, Linux, iOS, Android, and web with a single Go codebase, allowing you to Code Once, Run 
@@ -1085,6 +1087,7 @@
 - [ImranR98/Obtainium](https://github.com/ImranR98/Obtainium) - Get Android app updates straight from the source.
 - [laurent22/joplin](https://github.com/laurent22/joplin) - Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS.
 - [keymapperorg/KeyMapper](https://github.com/keymapperorg/KeyMapper) - An Android app to remap the buttons on your devices
+- [aaronhktan/jyut-dict](https://github.com/aaronhktan/jyut-dict) - A free, open-source, offline Cantonese Dictionary for Windows, Mac, Linux, and iOS. Qt, SwiftUI, SQLite. C++, Swift, Python.
 - [AlienKevin/wordshk_app](https://github.com/AlienKevin/wordshk_app) - An open Cantonese dictionary for iOS and Android built with Flutter
 - [ActivityWatch/aw-android](https://github.com/ActivityWatch/aw-android) - ActivityWatch for Android, using aw-server-rust as backend.
 - [FSpaceCore/SpaceCore](https://github.com/FSpaceCore/SpaceCore) - SpaceCore is a virtual Android system engine that can  engage users clone and run dual applications，this engine can also support device simulation, fake GPS and many other features.SpaceCore是一个虚拟引擎内核，
@@ -1177,6 +1180,7 @@
 - [Pool-Of-Tears/Myne](https://github.com/Pool-Of-Tears/Myne) - An android app to download & read ebooks from Project Gutenberg, built with  Jetpack Compose.
 - [dessalines/thumb-key](https://github.com/dessalines/thumb-key) - A privacy-conscious Android keyboard made for your thumbs
 - [keymapperorg/KeyMapper](https://github.com/keymapperorg/KeyMapper) - An Android app to remap the buttons on your devices
+- [aaronhktan/jyut-dict](https://github.com/aaronhktan/jyut-dict) - A free, open-source, offline Cantonese Dictionary for Windows, Mac, Linux, and iOS. Qt, SwiftUI, SQLite. C++, Swift, Python.
 - [Pool-Of-Tears/GreenStash](https://github.com/Pool-Of-Tears/GreenStash) - Simple FOSS android app to help you plan and manage your savings goals easily and establish the habit of saving money.
 - [mpv-android/mpv-android](https://github.com/mpv-android/mpv-android) - Video player for Android based on libmpv ↦ #mpv-android @ irc.libera.chat
 - [patzly/grocy-android](https://github.com/patzly/grocy-android) - ERP beyond your fridge, now on your phone – An awesome companion app for Grocy
@@ -1624,6 +1628,7 @@
 
 ## chrome 
 
+- [mearlhq/mearl](https://github.com/mearlhq/mearl) - Let AI agents verify web, desktop & mobile. Start in signed-in Chrome (CLI/Skill/MCP) to operate, debug & mock APIs; desktop & phones via optional Providers.
 - [bitwarden/clients](https://github.com/bitwarden/clients) - Bitwarden client apps (web, browser extension, desktop, and cli).
 - [gildas-lormeau/SingleFile-MV3](https://github.com/gildas-lormeau/SingleFile-MV3) - SingleFile version compatible with Manifest V3
 - [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) - Chrome DevTools for coding agents
@@ -1786,6 +1791,7 @@
 
 ## claude-code 
 
+- [mearlhq/mearl](https://github.com/mearlhq/mearl) - Let AI agents verify web, desktop & mobile. Start in signed-in Chrome (CLI/Skill/MCP) to operate, debug & mock APIs; desktop & phones via optional Providers.
 - [DozenTwelve/Papermorph](https://github.com/DozenTwelve/Papermorph) - An AI skill that turns books into animated, narrated, interactive web experiences
 - [cloveric/tarobird](https://github.com/cloveric/tarobird) - Open-source, self-hosted ADE (agentic development environment) that works like a chat app (IM). Supports Codex, Claude Code, DeepSeek and other terminal agents; your phone picks up any task from your 
 - [murongg/cove](https://github.com/murongg/cove) - Lightweight pure-Go native desktop workspace for running multiple AI coding agents in parallel across isolated Git worktrees, with native iOS & Android sync.
@@ -1795,7 +1801,7 @@
 - [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) - Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
 - [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) - A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identi
 - [earayu/Mingle](https://github.com/earayu/Mingle) - Bring your agent companion into the chat apps you already use. Runs on your machine, no server.
-- [01UNCLEDOG01/TokenTracker-Plus](https://github.com/01UNCLEDOG01/TokenTracker-Plus) - Windows/Mac 本地优先的 AI Token 用量追踪桌面端：59 款 AI 工具一键挂账、实时 tok/s、会话拓扑下钻、8 阶热力图、37 家限额卡、95 家福利指南、74 枚离线成就——100% 本地运行，无需账号与 API Key。TRAE CN 正式版会话照常上报 Token；Beta 版会话官方账单不记 Token，仅积分计费展示。MIT 开源。Local-first AI t
+- [01UNCLEDOG01/TokenTracker-Plus](https://github.com/01UNCLEDOG01/TokenTracker-Plus) - Windows/Mac 本地优先的 AI Token 用量追踪桌面端：60 款 AI 工具一键挂账、实时 tok/s、会话拓扑下钻、8 阶热力图、37 家限额卡、95 家福利指南、74 枚离线成就——100% 本地运行，无需账号与 API Key。TRAE CN 正式版会话照常上报 Token；Beta 版会话官方账单不记 Token，仅积分计费展示。MIT 开源。Local-first AI t
 - [yetone/magpie](https://github.com/yetone/magpie) - Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
 - [flyl1u/fly-island](https://github.com/flyl1u/fly-island) - A lightweight Dynamic Island for Windows. Track AI agent sessions and quotas, handle approvals, and see WeChat, QQ and email alerts. Includes synced lyrics, a file shelf, clipboard history, quick tran
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
@@ -1836,7 +1842,7 @@
 
 ## cli 
 
-- [YKLovePython/halfsize](https://github.com/YKLovePython/halfsize) - Compress, shrink or reduce any video (MP4, MOV, MKV) to a target size limit for Discord (10 MB), WhatsApp (16 MB), WeChat (20 MB) and for email attachments (18 MB). A local CLI for video compression w
+- [YKLovePython/halfsize](https://github.com/YKLovePython/halfsize) - Compress a video to an exact size (Discord 20 MB, WhatsApp 16 MB, WeChat 20 MB, email 18 MB) locally on Windows, macOS or Linux. Free open-source CLI and Windows .exe with FFmpeg, two-pass encoding, H
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [bitwarden/clients](https://github.com/bitwarden/clients) - Bitwarden client apps (web, browser extension, desktop, and cli).
 - [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) - Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
@@ -2454,7 +2460,7 @@
 ## developer-tools 
 
 - [murongg/cove](https://github.com/murongg/cove) - Lightweight pure-Go native desktop workspace for running multiple AI coding agents in parallel across isolated Git worktrees, with native iOS & Android sync.
-- [01UNCLEDOG01/TokenTracker-Plus](https://github.com/01UNCLEDOG01/TokenTracker-Plus) - Windows/Mac 本地优先的 AI Token 用量追踪桌面端：59 款 AI 工具一键挂账、实时 tok/s、会话拓扑下钻、8 阶热力图、37 家限额卡、95 家福利指南、74 枚离线成就——100% 本地运行，无需账号与 API Key。TRAE CN 正式版会话照常上报 Token；Beta 版会话官方账单不记 Token，仅积分计费展示。MIT 开源。Local-first AI t
+- [01UNCLEDOG01/TokenTracker-Plus](https://github.com/01UNCLEDOG01/TokenTracker-Plus) - Windows/Mac 本地优先的 AI Token 用量追踪桌面端：60 款 AI 工具一键挂账、实时 tok/s、会话拓扑下钻、8 阶热力图、37 家限额卡、95 家福利指南、74 枚离线成就——100% 本地运行，无需账号与 API Key。TRAE CN 正式版会话照常上报 Token；Beta 版会话官方账单不记 Token，仅积分计费展示。MIT 开源。Local-first AI t
 - [nekoium/Myosotis](https://github.com/nekoium/Myosotis) - Talk is cheap, show them the pic. Screenshot, scribble, and paste into your agent anytime, anywhere, all in a blink.
 - [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) - Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
 - [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) - A skill to stop your coding agent from burying the answer. ADHD-friendly output.
@@ -2506,7 +2512,7 @@
 
 ## discord 
 
-- [YKLovePython/halfsize](https://github.com/YKLovePython/halfsize) - Compress, shrink or reduce any video (MP4, MOV, MKV) to a target size limit for Discord (10 MB), WhatsApp (16 MB), WeChat (20 MB) and for email attachments (18 MB). A local CLI for video compression w
+- [YKLovePython/halfsize](https://github.com/YKLovePython/halfsize) - Compress a video to an exact size (Discord 20 MB, WhatsApp 16 MB, WeChat 20 MB, email 18 MB) locally on Windows, macOS or Linux. Free open-source CLI and Windows .exe with FFmpeg, two-pass encoding, H
 - [earayu/Mingle](https://github.com/earayu/Mingle) - Bring your agent companion into the chat apps you already use. Runs on your machine, no server.
 - [TranslucentTB/TranslucentTB](https://github.com/TranslucentTB/TranslucentTB) - A lightweight utility that makes the Windows taskbar translucent/transparent.
 - [langbot-app/LangBot](https://github.com/langbot-app/LangBot) - AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Int
@@ -3159,7 +3165,7 @@
 - [dolthub/dolt](https://github.com/dolthub/dolt) - Dolt – Git for Data
 - [Vinzent03/obsidian-git](https://github.com/Vinzent03/obsidian-git) - Integrate Git version control with automatic commit-and-sync and other advanced features in Obsidian.md
 - [vishal2376/git-coach](https://github.com/vishal2376/git-coach) - Git Coach is a Ads free education app designed to help users learn Git and explore its commands.
-- [dandavison/delta](https://github.com/dandavison/delta) - A syntax-highlighting interface for git, diff, blame, and grep/ripgrep
+- [dandavison/delta](https://github.com/dandavison/delta) - An interface for git, diff, blame, grep/ripgrep, and local code review
 - [warbacon/zunder-prompt](https://github.com/warbacon/zunder-prompt) - ⚡ Simple and fast zsh prompt based on gitstatus
 - [AmrDeveloper/GQL](https://github.com/AmrDeveloper/GQL) - GitQL is a extensible SQL-like query language and SDK to perform queries on various data sources such .git files with supports of most of SQL features such as grouping, ordering and aggregation and wi
 - [shervinea/mit-15-003-data-science-tools](https://github.com/shervinea/mit-15-003-data-science-tools) - Study guides for MIT's 15.003 Data Science Tools
@@ -3880,7 +3886,7 @@
 - [apache/fesod](https://github.com/apache/fesod) - Fast. Easy. Done. Processing spreadsheets without worrying about large files causing OOM.
 - [jellyfin/jellyfin-androidtv](https://github.com/jellyfin/jellyfin-androidtv) - Android TV Client for Jellyfin
 - [iSoron/uhabits](https://github.com/iSoron/uhabits) - Loop Habit Tracker, a mobile app for creating and maintaining long-term positive habits
-- [BlackyHawky/Clock](https://github.com/BlackyHawky/Clock) - Customizable, privacy‑first, open-source clock app inspired by AOSP Clock
+- [BlackyHawky/Clock](https://github.com/BlackyHawky/Clock) - Customizable, privacy‑first, open-source clock app inspired by AOSP DeskClock
 - [mendhak/gpslogger](https://github.com/mendhak/gpslogger) - :satellite: Lightweight GPS Logging Application For Android.
 - [wikimedia/apps-android-wikipedia](https://github.com/wikimedia/apps-android-wikipedia) - 📱The official Wikipedia app for Android!
 - [dgudim/Lockplan](https://github.com/dgudim/Lockplan) - A small app that shows your todo list on your lockscreen
@@ -4115,6 +4121,7 @@
 - [soupslurpr/BeauTyXT](https://github.com/soupslurpr/BeauTyXT) - Read, edit, and share plain text and Markdown.
 - [gkd-kit/gkd](https://github.com/gkd-kit/gkd) - 基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 | An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules
 - [v1tzor/TimePlanner](https://github.com/v1tzor/TimePlanner) - Absolutely free, convenient and fast daily task planning
+- [aaronhktan/jyut-dict](https://github.com/aaronhktan/jyut-dict) - A free, open-source, offline Cantonese Dictionary for Windows, Mac, Linux, and iOS. Qt, SwiftUI, SQLite. C++, Swift, Python.
 - [jing332/AlistAndroid](https://github.com/jing332/AlistAndroid) - AList 安卓版本，APK安装即用，无需Root或Termux。
 - [mhss1/MyBrain](https://github.com/mhss1/MyBrain) - All-in-one productivity app and AI assistant with Tasks, Notes, Calendar, Diary and Bookmarks.
 - [Kotlin/kmp-production-sample](https://github.com/Kotlin/kmp-production-sample) - This is an open-source, mobile, cross-platform application built with Kotlin Multiplatform Mobile. It's a simple RSS reader, and you can download it from the App Store and Google Play. It's been desig
@@ -4853,7 +4860,7 @@
 - [maximkurein/FocusEdit](https://github.com/maximkurein/FocusEdit) - A calm, minimalist editor for distraction-free writing: focus mode, typewriter scrolling, live Markdown, preview and Vim coach. macOS (AppKit) and Windows (Tauri).
 - [GaMa87/gall](https://github.com/GaMa87/gall) - ⚡ The file manager for keyboard lovers. Find any file in milliseconds, search inside every file, compare code, Excel sheets and photos side by side, see Git status, use Vim keys and undo anything. Mil
 - [yuxino/Mimi](https://github.com/yuxino/Mimi) - 把电脑或麦克风声音转成实时翻译字幕。Live translated subtitles from computer or microphone audio.
-- [01UNCLEDOG01/TokenTracker-Plus](https://github.com/01UNCLEDOG01/TokenTracker-Plus) - Windows/Mac 本地优先的 AI Token 用量追踪桌面端：59 款 AI 工具一键挂账、实时 tok/s、会话拓扑下钻、8 阶热力图、37 家限额卡、95 家福利指南、74 枚离线成就——100% 本地运行，无需账号与 API Key。TRAE CN 正式版会话照常上报 Token；Beta 版会话官方账单不记 Token，仅积分计费展示。MIT 开源。Local-first AI t
+- [01UNCLEDOG01/TokenTracker-Plus](https://github.com/01UNCLEDOG01/TokenTracker-Plus) - Windows/Mac 本地优先的 AI Token 用量追踪桌面端：60 款 AI 工具一键挂账、实时 tok/s、会话拓扑下钻、8 阶热力图、37 家限额卡、95 家福利指南、74 枚离线成就——100% 本地运行，无需账号与 API Key。TRAE CN 正式版会话照常上报 Token；Beta 版会话官方账单不记 Token，仅积分计费展示。MIT 开源。Local-first AI t
 - [yetone/magpie](https://github.com/yetone/magpie) - Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
 - [prasenjithiwale/edge-notes](https://github.com/prasenjithiwale/edge-notes) - A notes, tasks, focus and clipboard widget that lives on the edge of your screen. Frosted glass, encrypted, local-only. macOS, Windows, Linux.
 - [shaztechio/bunyi-app](https://github.com/shaztechio/bunyi-app) - Local, no-terminal desktop text-to-speech using Qwen3-TTS, for non-technical users: models auto-download with a progress bar, three modes (preset voices, voice design, voice cloning), and outputs are 
@@ -4987,7 +4994,7 @@
 - [Presto-io/Presto](https://github.com/Presto-io/Presto) - Markdown → Typst → PDF 桌面排版工具
 - [repplus/rep-chrome](https://github.com/repplus/rep-chrome) - rep+ — Burp-style HTTP Repeater for Chrome DevTools with built‑in AI to explain requests and suggest attacks
 - [Tencent/cherry-markdown](https://github.com/Tencent/cherry-markdown) - ✨ A Markdown Editor
-- [vnotex/vnote](https://github.com/vnotex/vnote) - A pleasant note-taking platform with native speed, majoring in Markdown, MindMap, Typst, and plain text.
+- [vnotex/vnote](https://github.com/vnotex/vnote) - A pleasant note-taking platform with native speed, majoring in Markdown, MindMap, Typst, rich text, and plain text.
 - [cotoami/cotoami-remake](https://github.com/cotoami/cotoami-remake) - Connect ideas and places in a knowledge graph. Designed for both private use and real-time collaboration through networked databases.
 - [mak-kirkland/chronicler](https://github.com/mak-kirkland/chronicler) - Chronicler is a free, offline worldbuilding tool and local wiki for writers, game masters, and tabletop RPG creators. It saves your notes as plain Markdown files on your computer. No sign-up, no subsc
 - [vdjagilev/nmap-formatter](https://github.com/vdjagilev/nmap-formatter) - A tool that allows you to convert NMAP results to html, csv, json, markdown, graphviz (dot), sqlite, excel and d2-lang. Simply put it's nmap converter.
@@ -5106,7 +5113,7 @@
 - [DP-Hridayan/aShellYou](https://github.com/DP-Hridayan/aShellYou) - A material you designed app for your ADB needs
 - [OmGodse/Notally](https://github.com/OmGodse/Notally) - A beautiful notes app
 - [Nain57/Smart-AutoClicker](https://github.com/Nain57/Smart-AutoClicker) - An open-source auto clicker on images for Android
-- [BlackyHawky/Clock](https://github.com/BlackyHawky/Clock) - Customizable, privacy‑first, open-source clock app inspired by AOSP Clock
+- [BlackyHawky/Clock](https://github.com/BlackyHawky/Clock) - Customizable, privacy‑first, open-source clock app inspired by AOSP DeskClock
 - [lorenzovngl/FoodExpirationDates](https://github.com/lorenzovngl/FoodExpirationDates) - 📱 Android app to track food expiration dates 🥦🥛🍎. Built with Jetpack Compose 🧩, MVVM 🛠️, Room 🗄️, and Material You 🎨.
 - [dgudim/Lockplan](https://github.com/dgudim/Lockplan) - A small app that shows your todo list on your lockscreen
 - [JunkFood02/Seal](https://github.com/JunkFood02/Seal) - 🦭 Video/Audio Downloader for Android, based on yt-dlp
@@ -5127,12 +5134,13 @@
 
 ## mcp 
 
+- [mearlhq/mearl](https://github.com/mearlhq/mearl) - Let AI agents verify web, desktop & mobile. Start in signed-in Chrome (CLI/Skill/MCP) to operate, debug & mock APIs; desktop & phones via optional Providers.
 - [847850277/shrimp-memory](https://github.com/847850277/shrimp-memory) - Own Your Memory. Local-first Rust MCP temporal memory server that distills AI coding sessions into versioned, traceable knowledge trees (SQLite / MySQL).
 - [Soodok/Deepseek-Harness-Local-Android](https://github.com/Soodok/Deepseek-Harness-Local-Android) - Run the DeepSeek Harness AI agent natively on Android — no root, no Termux, extension center included | 手机本地运行 DeepSeek Agent，免 Root 免 Termux
 - [anomalyco/hex](https://github.com/anomalyco/hex) - Local voice dictation for mac, windows and linux
 - [1EchA/how-to-vibecoding](https://github.com/1EchA/how-to-vibecoding) - Vibecoding 系列教程：从环境搭建到多智能体协作，涵盖 MCP、Skills、Agent 分工治理
 - [simplexai-labs/linger](https://github.com/simplexai-labs/linger) - Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design
-- [YKLovePython/halfsize](https://github.com/YKLovePython/halfsize) - Compress, shrink or reduce any video (MP4, MOV, MKV) to a target size limit for Discord (10 MB), WhatsApp (16 MB), WeChat (20 MB) and for email attachments (18 MB). A local CLI for video compression w
+- [YKLovePython/halfsize](https://github.com/YKLovePython/halfsize) - Compress a video to an exact size (Discord 20 MB, WhatsApp 16 MB, WeChat 20 MB, email 18 MB) locally on Windows, macOS or Linux. Free open-source CLI and Windows .exe with FFmpeg, two-pass encoding, H
 - [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) - Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) - Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
@@ -5153,7 +5161,7 @@
 - [different-ai/openwork](https://github.com/different-ai/openwork) - The open-source alternative to Claude Cowork (powered by opencode)
 - [heshengtao/super-agent-party](https://github.com/heshengtao/super-agent-party) - ⭐ All-in-one AI companion! Super Agent Party = Self hosted neuro sama + openclaw! ⭐ 全能AI伴侣！超级智能体派对 = 自托管neuro sama + openclaw!
 - [browseros-ai/BrowserOS](https://github.com/browseros-ai/BrowserOS) - 🌐 The browser built for your agents!
-- [seleniumbase/SeleniumBase](https://github.com/seleniumbase/SeleniumBase) - APIs for browser automation, E2E testing, and evading bot-detection. Includes CDP Mode: A stealthy configuration for chromium that passes every bot detection test.
+- [seleniumbase/SeleniumBase](https://github.com/seleniumbase/SeleniumBase) - APIs for browser automation, E2E testing, and evading bot-detection. Includes CDP Mode: Stealthy config for chromium-based browsers that passes every bot-detection test.
 - [julien040/anyquery](https://github.com/julien040/anyquery) - One SQL interface for 60+ tools (e.g., GitHub, Notion, Airtable). Plug into any LLM through MCP.
 - [CursorTouch/Windows-MCP](https://github.com/CursorTouch/Windows-MCP) - MCP Server for Computer Use in Windows
 - [lukasl-dev/rime](https://github.com/lukasl-dev/rime) - An MCP server for NixOS users.
@@ -5200,7 +5208,8 @@
 
 ## mcp-server 
 
-- [YKLovePython/halfsize](https://github.com/YKLovePython/halfsize) - Compress, shrink or reduce any video (MP4, MOV, MKV) to a target size limit for Discord (10 MB), WhatsApp (16 MB), WeChat (20 MB) and for email attachments (18 MB). A local CLI for video compression w
+- [mearlhq/mearl](https://github.com/mearlhq/mearl) - Let AI agents verify web, desktop & mobile. Start in signed-in Chrome (CLI/Skill/MCP) to operate, debug & mock APIs; desktop & phones via optional Providers.
+- [YKLovePython/halfsize](https://github.com/YKLovePython/halfsize) - Compress a video to an exact size (Discord 20 MB, WhatsApp 16 MB, WeChat 20 MB, email 18 MB) locally on Windows, macOS or Linux. Free open-source CLI and Windows .exe with FFmpeg, two-pass encoding, H
 - [skyzhao1223/zspace-cli](https://github.com/skyzhao1223/zspace-cli) - Agent Skill + zero-config CLI/SDK/MCP for ZSpace (极空间) NAS — no password, no SSH
 - [linny006/trending-claude-skills](https://github.com/linny006/trending-claude-skills) - Auto-updated leaderboard of trending claude-skills and AI agent repos, refreshed every 15 minutes
 - [webbrain-one/webbrain](https://github.com/webbrain-one/webbrain) - Open-source AI browser agent for Chrome and Firefox (monorepo) 🧠
@@ -5853,6 +5862,7 @@
 
 ## others 
 
+- [lyfZhixing/winfloat](https://github.com/lyfZhixing/winfloat) - 
 - [swoole/typephp](https://github.com/swoole/typephp) - Compile PHP to Native Binaries
 - [lilinji/English](https://github.com/lilinji/English) - 学习英语的一个小站
 - [oodzchen/rime-desktop](https://github.com/oodzchen/rime-desktop) - 裘钟 — 跨平台图形化管理 Rime 输入法配置
@@ -7050,7 +7060,7 @@
 - [TigerVNC/tigervnc](https://github.com/TigerVNC/tigervnc) - High performance, multi-platform VNC client and server
 - [interaminense/learning-english](https://github.com/interaminense/learning-english) - :gb: Useful links that will help me (and probably you) to learn English through the Internet.
 - [RealKai42/qwerty-learner](https://github.com/RealKai42/qwerty-learner) - 为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件 / Words learning and English muscle memory training software designed for keyboard workers
-- [byoungd/up](https://github.com/byoungd/up) - 中英双语终身学习指南：英语学习、AI 协作、真实项目与成长证据。
+- [byoungd/up](https://github.com/byoungd/up) - 人生指南 人生进阶指南 韩先凯的人生进阶指南 中英双语终身学习指南：AI、真实项目与成长证据。
 - [joric/nrfmicro](https://github.com/joric/nrfmicro) - A Pro Micro alternative for wireless keyboards
 - [tinyboxxx/TiBoard](https://github.com/tinyboxxx/TiBoard) - TiBoard的硬件部分及说明文件
 - [teknium1/GPTeacher](https://github.com/teknium1/GPTeacher) - A collection of modular datasets generated by GPT-4, General-Instruct - Roleplay-Instruct - Code-Instruct - and Toolformer
@@ -7471,7 +7481,7 @@
 - [xberg-io/xberg](https://github.com/xberg-io/xberg) - The fast, precise document-intelligence engine for every language: text, tables and metadata from 100+ formats, with OCR, transcription and code intelligence.
 - [Therrion1520/reposicion_wms](https://github.com/Therrion1520/reposicion_wms) - 🟩 Manage stock flow efficiently with Reposición WMS, a lightweight system for small businesses to streamline inventory and restocking processes.
 - [mapproxy/mapproxy](https://github.com/mapproxy/mapproxy) - MapProxy is a tile cache and WMS proxy
-- [seleniumbase/SeleniumBase](https://github.com/seleniumbase/SeleniumBase) - APIs for browser automation, E2E testing, and evading bot-detection. Includes CDP Mode: A stealthy configuration for chromium that passes every bot detection test.
+- [seleniumbase/SeleniumBase](https://github.com/seleniumbase/SeleniumBase) - APIs for browser automation, E2E testing, and evading bot-detection. Includes CDP Mode: Stealthy config for chromium-based browsers that passes every bot-detection test.
 - [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium) - A browser automation framework and ecosystem.
 - [fastapi/typer](https://github.com/fastapi/typer) - Typer, build great CLIs. Easy to code. Based on Python type hints.
 - [xsrazy/Download-All-Tiktok-Videos](https://github.com/xsrazy/Download-All-Tiktok-Videos) - Download all tiktok videos including description from username without watermark.
@@ -8085,7 +8095,7 @@
 - [geri1701/niccalc](https://github.com/geri1701/niccalc) - A tool to calculate nicotine amount needed for an e-cigarette liquid
 - [mytechnotalent/Reverse-Engineering](https://github.com/mytechnotalent/Reverse-Engineering) - A FREE comprehensive reverse engineering tutorial covering x86, x64, 32-bit/64-bit ARM, 8-bit AVR and 32-bit RISC-V architectures.
 - [gsidhu/buzee-tauri](https://github.com/gsidhu/buzee-tauri) - A superfast full-text search application
-- [dandavison/delta](https://github.com/dandavison/delta) - A syntax-highlighting interface for git, diff, blame, and grep/ripgrep
+- [dandavison/delta](https://github.com/dandavison/delta) - An interface for git, diff, blame, grep/ripgrep, and local code review
 - [sxyazi/yazi](https://github.com/sxyazi/yazi) - 💥 Blazing fast terminal file manager written in Rust, based on async I/O.
 - [alexpasmantier/television](https://github.com/alexpasmantier/television) - A very fast, portable and hackable fuzzy finder.
 - [fastn-stack/fastn](https://github.com/fastn-stack/fastn) - 🚧 (Alpha stage software) fastn 🏎️ - better way to build websites 🚧
@@ -8417,6 +8427,7 @@
 
 ## skills 
 
+- [mearlhq/mearl](https://github.com/mearlhq/mearl) - Let AI agents verify web, desktop & mobile. Start in signed-in Chrome (CLI/Skill/MCP) to operate, debug & mock APIs; desktop & phones via optional Providers.
 - [Ontos-AI/knowhere](https://github.com/Ontos-AI/knowhere) - Knowhere extracts, parses, and outputs structured chunks ready for AI Agents and RAG.
 - [ningbainb/deepseek-harness-desktop](https://github.com/ningbainb/deepseek-harness-desktop) - Open-source AI desktop workspace built on DeepSeek Harness, with local memory, Pilot workflows, and project automation. Windows, macOS, and Linux.
 - [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) - Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and
@@ -8924,7 +8935,7 @@
 - [pranshuparmar/witr](https://github.com/pranshuparmar/witr) - Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI.
 - [allinurl/goaccess](https://github.com/allinurl/goaccess) - GoAccess is a real-time web log analyzer and interactive viewer that runs in a terminal in *nix systems or through your browser.
 - [freeok/so-novel](https://github.com/freeok/so-novel) - 小说下载｜网文下载 | 网络小说
-- [dandavison/delta](https://github.com/dandavison/delta) - A syntax-highlighting interface for git, diff, blame, and grep/ripgrep
+- [dandavison/delta](https://github.com/dandavison/delta) - An interface for git, diff, blame, grep/ripgrep, and local code review
 - [JFreegman/toxic](https://github.com/JFreegman/toxic) - A Tox-based instant messaging and video chat client.
 - [sxyazi/yazi](https://github.com/sxyazi/yazi) - 💥 Blazing fast terminal file manager written in Rust, based on async I/O.
 - [alexpasmantier/television](https://github.com/alexpasmantier/television) - A very fast, portable and hackable fuzzy finder.
@@ -9200,7 +9211,7 @@
 - [fanglingsu/vimb](https://github.com/fanglingsu/vimb) - Vimb - the vim like browser is a webkit based web browser that behaves like the vimperator plugin for the firefox and usage paradigms from the great editor vim. The goal of vimb is to build a complete
 - [y3owk1n/neru](https://github.com/y3owk1n/neru) - Hints, grids and vim keys for your whole desktop. Built for macOS, linux and windows, natively.
 - [tridactyl/tridactyl](https://github.com/tridactyl/tridactyl) - A Vim-like interface for Firefox, inspired by Vimperator/Pentadactyl.
-- [vnotex/vnote](https://github.com/vnotex/vnote) - A pleasant note-taking platform with native speed, majoring in Markdown, MindMap, Typst, and plain text.
+- [vnotex/vnote](https://github.com/vnotex/vnote) - A pleasant note-taking platform with native speed, majoring in Markdown, MindMap, Typst, rich text, and plain text.
 - [AlfredoSequeida/hints](https://github.com/AlfredoSequeida/hints) - Hints lets you navigate GUI applications in Linux without your mouse by displaying "hints" you can type on your keyboard to interact with GUI elements.
 - [rahji/helix-ghost](https://github.com/rahji/helix-ghost) - Helix client for GhostText - Edit browser text areas in Helix (or another editor!)
 - [acejump/AceJump](https://github.com/acejump/AceJump) - 🅰️ single character search, select, and jump
@@ -9426,7 +9437,7 @@
 
 ## whatsapp 
 
-- [YKLovePython/halfsize](https://github.com/YKLovePython/halfsize) - Compress, shrink or reduce any video (MP4, MOV, MKV) to a target size limit for Discord (10 MB), WhatsApp (16 MB), WeChat (20 MB) and for email attachments (18 MB). A local CLI for video compression w
+- [YKLovePython/halfsize](https://github.com/YKLovePython/halfsize) - Compress a video to an exact size (Discord 20 MB, WhatsApp 16 MB, WeChat 20 MB, email 18 MB) locally on Windows, macOS or Linux. Free open-source CLI and Windows .exe with FFmpeg, two-pass encoding, H
 - [tinode/tindroid](https://github.com/tinode/tindroid) - Tinode chat client application for Android
 - [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) - Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬
 - [NeoKode/quantum-bot](https://github.com/NeoKode/quantum-bot) - Bot designed for a friendly, fun and simple audience. It was prioritized to be run in termux from Android with basic javascript (I don't study programming, but it's fun to do this muahahaha :v), thank
@@ -9446,9 +9457,9 @@
 - [GaMa87/gall](https://github.com/GaMa87/gall) - ⚡ The file manager for keyboard lovers. Find any file in milliseconds, search inside every file, compare code, Excel sheets and photos side by side, see Git status, use Vim keys and undo anything. Mil
 - [yuxino/Mimi](https://github.com/yuxino/Mimi) - 把电脑或麦克风声音转成实时翻译字幕。Live translated subtitles from computer or microphone audio.
 - [sigoden/window-switcher](https://github.com/sigoden/window-switcher) - Easily switch between windows of the same app with Alt+` (Backtick), also switch between apps with Alt+Tab.
-- [YKLovePython/halfsize](https://github.com/YKLovePython/halfsize) - Compress, shrink or reduce any video (MP4, MOV, MKV) to a target size limit for Discord (10 MB), WhatsApp (16 MB), WeChat (20 MB) and for email attachments (18 MB). A local CLI for video compression w
+- [YKLovePython/halfsize](https://github.com/YKLovePython/halfsize) - Compress a video to an exact size (Discord 20 MB, WhatsApp 16 MB, WeChat 20 MB, email 18 MB) locally on Windows, macOS or Linux. Free open-source CLI and Windows .exe with FFmpeg, two-pass encoding, H
 - [sliver301/Py-Package-Downloader](https://github.com/sliver301/Py-Package-Downloader) - Get Python packages onto Windows PCs without internet: pick or scan scripts, download wheels for the offline PC's Python, and build a one-file offline installer exe.
-- [01UNCLEDOG01/TokenTracker-Plus](https://github.com/01UNCLEDOG01/TokenTracker-Plus) - Windows/Mac 本地优先的 AI Token 用量追踪桌面端：59 款 AI 工具一键挂账、实时 tok/s、会话拓扑下钻、8 阶热力图、37 家限额卡、95 家福利指南、74 枚离线成就——100% 本地运行，无需账号与 API Key。TRAE CN 正式版会话照常上报 Token；Beta 版会话官方账单不记 Token，仅积分计费展示。MIT 开源。Local-first AI t
+- [01UNCLEDOG01/TokenTracker-Plus](https://github.com/01UNCLEDOG01/TokenTracker-Plus) - Windows/Mac 本地优先的 AI Token 用量追踪桌面端：60 款 AI 工具一键挂账、实时 tok/s、会话拓扑下钻、8 阶热力图、37 家限额卡、95 家福利指南、74 枚离线成就——100% 本地运行，无需账号与 API Key。TRAE CN 正式版会话照常上报 Token；Beta 版会话官方账单不记 Token，仅积分计费展示。MIT 开源。Local-first AI t
 - [AntonyCorbett/OnlyM](https://github.com/AntonyCorbett/OnlyM) - Simple Media Player (audio, video and images) for use in meetings.
 - [VizzleTF/alerse-win](https://github.com/VizzleTF/alerse-win) - Windows builds of Alerse, a free, open-source Arc browser alternative on ungoogled-chromium
 - [nekoium/Myosotis](https://github.com/nekoium/Myosotis) - Talk is cheap, show them the pic. Screenshot, scribble, and paste into your agent anytime, anywhere, all in a blink.
