@@ -379,7 +379,7 @@
 - [bytedance/UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop) - The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra
 - [camel-ai/owl](https://github.com/camel-ai/owl) - 🦉 OWL: Optimized Workforce Learning for General Multi-Agent Assistance in Real-World Task Automation
 - [Skythinker616/gpt-assistant-android](https://github.com/Skythinker616/gpt-assistant-android) - 【新增智能体模式】安卓端全场景GPT助手，可用音量键唤起并进行语音交流，支持联网、拍照、模板、附件解析、智能体模式等 | GPT assistant for Android, activated via volume keys for voice interaction, supporting features such as networking, taking photos, template
-- [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) - 在任意聊天工具中，打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI fe
+- [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) - 在任意聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI fea
 - [zilliztech/deep-searcher](https://github.com/zilliztech/deep-searcher) - Open Source Deep Research Alternative to Reason and Search on Private Data. Written in Python.
 - [datawhalechina/handy-ollama](https://github.com/datawhalechina/handy-ollama) - 动手学Ollama，CPU玩转大模型部署，在线阅读地址：https://datawhalechina.github.io/handy-ollama/
 - [ArtisanCloud/BrainX](https://github.com/ArtisanCloud/BrainX) - BrainX 是一个智能系统，分析各种媒体格式，整合到知识库，并生成定制内容，包括机器人、洞察和媒体。它旨在为用户提供个性化和自动化的解决方案。
@@ -535,7 +535,7 @@
 - [GitHubDaily/GitHubDaily](https://github.com/GitHubDaily/GitHubDaily) - 坚持分享 GitHub 上高质量、有趣实用的开源技术教程、开发者工具、编程网站、技术资讯。A list cool, interesting projects of GitHub.
 - [pipipi-pikachu/PPTist](https://github.com/pipipi-pikachu/PPTist) - PowerPoint-ist（/'pauəpɔintist/）, An online presentation application that replicates most of the commonly used features of MS PowerPoint, allowing for the editing and presentation of PPT online. It als
 - [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) - Implement a ChatGPT-like LLM in PyTorch from scratch, step by step
-- [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) - 在任意聊天工具中，打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI fe
+- [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) - 在任意聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI fea
 - [LawDigital/redink](https://github.com/LawDigital/redink) - An alternative AI assistant for Microsoft Office that works with your favorite LLM API
 - [jeecgboot/jimureport](https://github.com/jeecgboot/jimureport) - 积木报表：免费开源的报表与 BI 工具，可视化报表设计、数据大屏、仪表盘、打印设计、数据填报一站搞定；AI 一句话生成报表和大屏，Chat2BI 智能问数，类 Excel 在线设计，兼容国产信创数据源，是帆软、润乾报表的免费替代。
 - [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx) - Open Source AI Platform - AI Chat with advanced features that works with every LLM
@@ -621,7 +621,7 @@
 - [nicedreamzapp/FiaOS](https://github.com/nicedreamzapp/FiaOS) - Open a browser tab — you're now driving your computer. Live remote desktop + real PTY shell (Claude Code, vim, top) + on-device voice. macOS and Windows, every machine you own behind one URL and one p
 - [skyzhao1223/zspace-cli](https://github.com/skyzhao1223/zspace-cli) - Agent Skill + zero-config CLI/SDK/MCP for ZSpace (极空间) NAS — no password, no SSH
 - [ningbainb/deepseek-harness-desktop](https://github.com/ningbainb/deepseek-harness-desktop) - Open-source AI desktop workspace built on DeepSeek Harness, with local memory, Pilot workflows, and project automation. Windows, macOS, and Linux.
-- [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) - Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.
+- [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) - Open-source agent for terminal, web, and desktop. Contributions always welcome!
 - [liyupi/ai-guide](https://github.com/liyupi/ai-guide) - 程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、Prompt 提示词大全、AI 知识百科（Agent Skills / RAG / MCP / A2A）、AI 编程教程（Harness Engineering）、AI 工具用法（Cu
 - [beancookie/chrome-needle](https://github.com/beancookie/chrome-needle) - Chrome extension running a 45M-parameter LLM (Needle 2) entirely in WASM. Natural-language control of tabs, forms, pages, and custom scripts — fully offline.
 - [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) - Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and
@@ -641,10 +641,11 @@
 
 ## ai-agents 
 
+- [ThomasRohde/ternlet](https://github.com/ThomasRohde/ternlet) - Ternlet is a Windows browser where you and your AI agent work on the same page. Built with Rust, GPUI, WebView2 and WebMCP.
 - [cogwheel0/conduit](https://github.com/cogwheel0/conduit) - Native iOS and Android client for Open WebUI, LibreChat, direct OpenAI-compatible and Ollama endpoints, and Hermes agents, with a desktop app for macOS, Windows and Linux.
 - [datadrivenconstruction/OpenConstructionDesign](https://github.com/datadrivenconstruction/OpenConstructionDesign) - Open-source CAD-BIM editor where you and your AI build the same model with the same 144 tools: desktop, browser, CLI, MCP, IFC in/out, ERP link.
 - [Poy-Coder/Trellis](https://github.com/Poy-Coder/Trellis) - Windows 和 macOS 本地优先的多 Agent 工作台，统一跟进会话任务、记忆、长期维护、产物与交接。A local-first desktop hub for AI agents, tasks, memory and handoffs.
-- [harlliu/HaroMemory](https://github.com/harlliu/HaroMemory) - Vectorless, Prefix-KV-Cached hierarchical long-term memory engine for AI Agents (Rust, single SQLite file, 886 KB iOS arm64 SDK, native MCP server). Zero vector DB, zero embeddings — 86.7% on LongMemE
+- [harlliu/HaroMemory](https://github.com/harlliu/HaroMemory) - Vectorless, Prefix-KV-Cached hierarchical long-term memory engine for AI Agents (Rust, single SQLite, 886 KB iOS SDK, MCP). Zero vector DB — 89.4% LongMemEval-S (500), 85.5% LoCoMo (1,540),       84x 
 - [DozenTwelve/Papermorph](https://github.com/DozenTwelve/Papermorph) - An AI skill that turns books into animated, narrated, interactive web experiences
 - [cloveric/tarobird](https://github.com/cloveric/tarobird) - Open-source, self-hosted ADE (agentic development environment) that works like a chat app (IM). Supports Codex, Claude Code, DeepSeek and other terminal agents; your phone picks up any task from your 
 - [Soodok/Deepseek-Harness-Local-Android](https://github.com/Soodok/Deepseek-Harness-Local-Android) - Run the DeepSeek Harness AI agent natively on Android — no root, no Termux, extension center included | 手机本地运行 DeepSeek Agent，免 Root 免 Termux
@@ -737,6 +738,7 @@
 
 ## android 
 
+- [Wlaina/Ifboard](https://github.com/Wlaina/Ifboard) - 手机和电脑通用的中文输入法（Android / Windows / iOS 测试版）。全拼、双拼、滑行输入、盲打纠错，剪贴板、词库和文件加密互通。开源，没有广告，不上传你打的字。
 - [cogwheel0/conduit](https://github.com/cogwheel0/conduit) - Native iOS and Android client for Open WebUI, LibreChat, direct OpenAI-compatible and Ollama endpoints, and Hermes agents, with a desktop app for macOS, Windows and Linux.
 - [budtmo/docker-android](https://github.com/budtmo/docker-android) - Android in docker solution with noVNC supported, video recording, mcp server and AI-agent
 - [margelo/react-native-vision-camera](https://github.com/margelo/react-native-vision-camera) - 📸 A powerful, high-performance React Native Camera library.
@@ -816,7 +818,7 @@
 - [Hamza417/Inure](https://github.com/Hamza417/Inure) - An elegant and beautiful premium Android app manager with Root and Shizuku support, a built-in terminal, analytics, virustotal, debloat, stats and various other features with a custom theme engine, de
 - [DrewCarlson/TorrentSearch-Kotlin](https://github.com/DrewCarlson/TorrentSearch-Kotlin) - Kotlin multiplatform torrent provider search client
 - [onionshare/onionshare-android](https://github.com/onionshare/onionshare-android) - Android version of OnionShare
-- [shubham0204/SmolChat-Android](https://github.com/shubham0204/SmolChat-Android) - Running any GGUF SLMs/LLMs locally, on-device in Android
+- [shubham0204/SmolChat-Android](https://github.com/shubham0204/SmolChat-Android) - Run GGUF small language models completely offline on Android — with Hugging Face Hub, voice input, Quick Actions, and a built-in OpenAI-compatible server.
 - [BelledonneCommunications/linphone-android](https://github.com/BelledonneCommunications/linphone-android) - Linphone.org mirror for linphone-android (https://gitlab.linphone.org/BC/public/linphone-android)
 - [Skythinker616/gpt-assistant-android](https://github.com/Skythinker616/gpt-assistant-android) - 【新增智能体模式】安卓端全场景GPT助手，可用音量键唤起并进行语音交流，支持联网、拍照、模板、附件解析、智能体模式等 | GPT assistant for Android, activated via volume keys for voice interaction, supporting features such as networking, taking photos, template
 - [CosminMihuMDC/KtorMonitor](https://github.com/CosminMihuMDC/KtorMonitor) - Powerful tool to monitor Ktor Client, OkHttp and http4k requests and responses, making it easier to debug and analyze network communication.
@@ -1497,7 +1499,7 @@
 - [neomutt/neomutt](https://github.com/neomutt/neomutt) - ✉️ Teaching an Old Dog New Tricks -- IRC: #neomutt on irc.libera.chat
 - [mytechnotalent/Reverse-Engineering](https://github.com/mytechnotalent/Reverse-Engineering) - A FREE comprehensive reverse engineering tutorial covering x86, x64, 32-bit/64-bit ARM, 8-bit AVR and 32-bit RISC-V architectures.
 - [FreeRDP/FreeRDP](https://github.com/FreeRDP/FreeRDP) - FreeRDP is a free remote desktop protocol library and clients
-- [curl/curl](https://github.com/curl/curl) - A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SF
+- [curl/curl](https://github.com/curl/curl) - A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, 
 - [grame-cncm/faust](https://github.com/grame-cncm/faust) - Functional programming language for signal processing and sound synthesis
 - [videolan/vlc](https://github.com/videolan/vlc) - VLC media player - plays everything, runs anywhere. Code here: https://code.videolan.org/videolan/vlc
 - [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) - Mirror of https://git.ffmpeg.org/ffmpeg.git
@@ -1573,7 +1575,7 @@
 - [infinition/langolier](https://github.com/infinition/langolier) - Local knowledge studio. Index your documents, code, video and voice notes, then get answers with citations from a local or cloud model. Export any assistant as a standalone chatbot.
 - [yamadashy/repomix](https://github.com/yamadashy/repomix) - 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like C
 - [mewmix/nabu](https://github.com/mewmix/nabu) - A multi engine TTS & LLM edge computing playground with audio book features and more!
-- [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) - 在任意聊天工具中，打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI fe
+- [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) - 在任意聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI fea
 - [1Panel-dev/MaxKB](https://github.com/1Panel-dev/MaxKB) - 🔥 MaxKB is an open-source platform for building enterprise-grade agents.  强大易用的开源企业级智能体平台。
 - [sigoden/aichat](https://github.com/sigoden/aichat) - All-in-one LLM CLI tool featuring Shell Assistant, Chat-REPL, RAG, AI Tools & Agents, with access to OpenAI, Claude, Gemini, Ollama, Groq, and more.
 - [gptme/gptme](https://github.com/gptme/gptme) - Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web. Make your own persistent autonomous agent on top!
@@ -1596,7 +1598,7 @@
 - [LonePheasantWarrior/TalkifyTTS](https://github.com/LonePheasantWarrior/TalkifyTTS) - 云端大模型驱动的 Android 语音合成应用（TTS引擎）。支持ChatGPT、Gemini、豆包、腾讯、微软、千问等模型。Cloud LLM-driven Android TTS engine supporting ChatGPT, Gemini, Doubao, Tencent, Microsoft, Qwen, and more.
 - [yetone/magpie](https://github.com/yetone/magpie) - Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
 - [liyupi/ai-guide](https://github.com/liyupi/ai-guide) - 程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、Prompt 提示词大全、AI 知识百科（Agent Skills / RAG / MCP / A2A）、AI 编程教程（Harness Engineering）、AI 工具用法（Cu
-- [bytedoger/awesome-OpenPrice](https://github.com/bytedoger/awesome-OpenPrice) - 开源 AI 订阅与 API 中转站比价平台｜实时对比 Gemini (Pro/Ultra/反重力)、ChatGPT Plus/Pro、Claude Pro/Max、Grok、Cursor 全网底价、App Store 低价区与 API 倍率延迟 | Open-source AI Subscription & LLM API Price Tracker
+- [bytedoger/awesome-OpenPrice](https://github.com/bytedoger/awesome-OpenPrice) - 全网 AI 订阅渠道比价与 API 中转站实测推荐｜对比 Gemini (学生认证/Pro/Ultra/反重力)、ChatGPT Plus/Pro、Claude Pro/Max、Grok、Cursor 底价、App Store 低价区与 API 倍率缓存延迟 | AI Subscription & LLM API Price Tracker
 - [yamadashy/repomix](https://github.com/yamadashy/repomix) - 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like C
 - [2noise/ChatTTS](https://github.com/2noise/ChatTTS) - A generative speech model for daily dialogue.
 - [brianpetro/obsidian-smart-connections](https://github.com/brianpetro/obsidian-smart-connections) - Find related notes and excerpts while writing. Your link building copilot displays relevant content in graph + list view. A local embedding model powers semantic search. Zero setup. No API key.
@@ -1611,7 +1613,7 @@
 - [Aider-AI/aider](https://github.com/Aider-AI/aider) - aider is AI pair programming in your terminal
 - [Skythinker616/gpt-assistant-android](https://github.com/Skythinker616/gpt-assistant-android) - 【新增智能体模式】安卓端全场景GPT助手，可用音量键唤起并进行语音交流，支持联网、拍照、模板、附件解析、智能体模式等 | GPT assistant for Android, activated via volume keys for voice interaction, supporting features such as networking, taking photos, template
 - [SmartSchoolAI/ai-to-pptx](https://github.com/SmartSchoolAI/ai-to-pptx) - 前端后端同时开源。 Ai-to-pptx是一个使用AI技术(DeepSeek)制作PPTX的助手，支持在线生成和导出PPTX。 主要功能: 1 使用DeepSeek等大语言模型来生成大纲 2 生成PPTX的时候可以选择不同的模板 3 支持导出PPTX
-- [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) - 在任意聊天工具中，打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI fe
+- [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) - 在任意聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI fea
 - [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx) - Open Source AI Platform - AI Chat with advanced features that works with every LLM
 - [papersgpt/papersgpt-for-zotero](https://github.com/papersgpt/papersgpt-for-zotero) - AI research agent for Zotero — Deep Research, chat with PDFs, whole-library search, literature review, AutoPilot. GPT-6.3, Claude Opus/Sonnet 5.6, Minimax M4, 30+ LLMs or fully local. MCP server built
 - [yihong0618/xiaogpt](https://github.com/yihong0618/xiaogpt) - Play ChatGPT and other LLM with Xiaomi AI Speaker
@@ -1706,6 +1708,7 @@
 
 ## chrome-extension 
 
+- [Troray/HarPocket](https://github.com/Troray/HarPocket) - Lightweight, privacy-first browser extension for Firefox & Chromium to capture network requests and export HAR 1.2 files without DevTools. | 轻量级、注重隐私的跨浏览器抓包扩展（Firefox / Chromium），免开开发者工具即可捕获网络请求并导出标准 
 - [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) - Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
 - [kizuna-ai-lab/sokuji](https://github.com/kizuna-ai-lab/sokuji) - Real-time two-way speech translation for bilingual meetings — auto-detects the spoken language and translates both directions, cloud or fully offline on-device. Desktop (Windows · macOS · Linux) + bro
 - [gildas-lormeau/SingleFile-MV3](https://github.com/gildas-lormeau/SingleFile-MV3) - SingleFile version compatible with Manifest V3
@@ -1792,7 +1795,7 @@
 - [silverstein/minutes](https://github.com/silverstein/minutes) - Open-source, local-first Granola/Otter alternative that Claude Code, Codex, Cursor, and any MCP client can query. Meetings, calls, and voice memos transcribed on-device into markdown you own.
 - [liyupi/ai-guide](https://github.com/liyupi/ai-guide) - 程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、Prompt 提示词大全、AI 知识百科（Agent Skills / RAG / MCP / A2A）、AI 编程教程（Harness Engineering）、AI 工具用法（Cu
 - [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) - from vibe coding to agentic engineering - practice makes claude perfect
-- [bytedoger/awesome-OpenPrice](https://github.com/bytedoger/awesome-OpenPrice) - 开源 AI 订阅与 API 中转站比价平台｜实时对比 Gemini (Pro/Ultra/反重力)、ChatGPT Plus/Pro、Claude Pro/Max、Grok、Cursor 全网底价、App Store 低价区与 API 倍率延迟 | Open-source AI Subscription & LLM API Price Tracker
+- [bytedoger/awesome-OpenPrice](https://github.com/bytedoger/awesome-OpenPrice) - 全网 AI 订阅渠道比价与 API 中转站实测推荐｜对比 Gemini (学生认证/Pro/Ultra/反重力)、ChatGPT Plus/Pro、Claude Pro/Max、Grok、Cursor 底价、App Store 低价区与 API 倍率缓存延迟 | AI Subscription & LLM API Price Tracker
 - [yamadashy/repomix](https://github.com/yamadashy/repomix) - 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like C
 - [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory) - #1 Persistent memory for AI coding agents based on real-world benchmarks
 - [ruvnet/RuView](https://github.com/ruvnet/RuView) - π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
@@ -1825,7 +1828,7 @@
 ## claude-code 
 
 - [LinklyAI/awesome-ai-design-skills](https://github.com/LinklyAI/awesome-ai-design-skills) - Find design skills for Claude Code, Codex and Cursor. Try live demos before you install. 11 categories, updated weekly.
-- [harlliu/HaroMemory](https://github.com/harlliu/HaroMemory) - Vectorless, Prefix-KV-Cached hierarchical long-term memory engine for AI Agents (Rust, single SQLite file, 886 KB iOS arm64 SDK, native MCP server). Zero vector DB, zero embeddings — 86.7% on LongMemE
+- [harlliu/HaroMemory](https://github.com/harlliu/HaroMemory) - Vectorless, Prefix-KV-Cached hierarchical long-term memory engine for AI Agents (Rust, single SQLite, 886 KB iOS SDK, MCP). Zero vector DB — 89.4% LongMemEval-S (500), 85.5% LoCoMo (1,540),       84x 
 - [mearlhq/mearl](https://github.com/mearlhq/mearl) - Let AI agents verify web, desktop & mobile. Start in signed-in Chrome (CLI/Skill/MCP) to operate, debug & mock APIs; desktop & phones via optional Providers.
 - [DozenTwelve/Papermorph](https://github.com/DozenTwelve/Papermorph) - An AI skill that turns books into animated, narrated, interactive web experiences
 - [cloveric/tarobird](https://github.com/cloveric/tarobird) - Open-source, self-hosted ADE (agentic development environment) that works like a chat app (IM). Supports Codex, Claude Code, DeepSeek and other terminal agents; your phone picks up any task from your 
@@ -1850,7 +1853,7 @@
 - [liyupi/ai-guide](https://github.com/liyupi/ai-guide) - 程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、Prompt 提示词大全、AI 知识百科（Agent Skills / RAG / MCP / A2A）、AI 编程教程（Harness Engineering）、AI 工具用法（Cu
 - [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) - from vibe coding to agentic engineering - practice makes claude perfect
 - [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) - Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and
-- [bytedoger/awesome-OpenPrice](https://github.com/bytedoger/awesome-OpenPrice) - 开源 AI 订阅与 API 中转站比价平台｜实时对比 Gemini (Pro/Ultra/反重力)、ChatGPT Plus/Pro、Claude Pro/Max、Grok、Cursor 全网底价、App Store 低价区与 API 倍率延迟 | Open-source AI Subscription & LLM API Price Tracker
+- [bytedoger/awesome-OpenPrice](https://github.com/bytedoger/awesome-OpenPrice) - 全网 AI 订阅渠道比价与 API 中转站实测推荐｜对比 Gemini (学生认证/Pro/Ultra/反重力)、ChatGPT Plus/Pro、Claude Pro/Max、Grok、Cursor 底价、App Store 低价区与 API 倍率缓存延迟 | AI Subscription & LLM API Price Tracker
 - [tiann/hapi](https://github.com/tiann/hapi) - App for Codex / Claude Code / Pi / OpenCode / Kimi Code / Grok Build, vibe coding anytime, anywhere
 - [atuinsh/atuin](https://github.com/atuinsh/atuin) - ✨ Shell history and AI agent sessions, searchable, resumable and synced across machines
 - [WenyuChiou/awesome-agentic-ai-zh](https://github.com/WenyuChiou/awesome-agentic-ai-zh) - A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources and hands-on examples. 中文 AI agent 學習地圖。
@@ -1890,7 +1893,7 @@
 - [gildas-lormeau/SingleFileZ](https://github.com/gildas-lormeau/SingleFileZ) - Web Extension to save a faithful copy of an entire web page in a self-extracting ZIP file
 - [skyzhao1223/zspace-cli](https://github.com/skyzhao1223/zspace-cli) - Agent Skill + zero-config CLI/SDK/MCP for ZSpace (极空间) NAS — no password, no SSH
 - [Raphire/Win11Debloat](https://github.com/Raphire/Win11Debloat) - A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other changes to declutter and customize your Windows experience. Wi
-- [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) - Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.
+- [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) - Open-source agent for terminal, web, and desktop. Contributions always welcome!
 - [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) - Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and
 - [gnomeria/usbtree](https://github.com/gnomeria/usbtree) - Live USB device tree in your terminal. Rust TUI, no root, no libusb. Full activity metrics on Linux; device tree on macOS/Windows.
 - [apache/maka](https://github.com/apache/maka) - Apache Maka (Incubating) is a high-performance agent workspace that keeps a complete record of everything it did.
@@ -2146,7 +2149,7 @@
 - [conan-io/conan](https://github.com/conan-io/conan) - Conan - The open-source C and C++ package manager
 - [terroo/terroo.github.io](https://github.com/terroo/terroo.github.io) - Terminal Root English version
 - [ArthurSonzogni/Diagon](https://github.com/ArthurSonzogni/Diagon) - Interactive ASCII art diagram generators. :star2:
-- [shubham0204/SmolChat-Android](https://github.com/shubham0204/SmolChat-Android) - Running any GGUF SLMs/LLMs locally, on-device in Android
+- [shubham0204/SmolChat-Android](https://github.com/shubham0204/SmolChat-Android) - Run GGUF small language models completely offline on Android — with Hugging Face Hub, voice input, Quick Actions, and a built-in OpenAI-compatible server.
 - [papyrussolution/OpenPapyrus](https://github.com/papyrussolution/OpenPapyrus) - Sophisticated ERP, CRM, Point-Of-Sale, etc. Open source now. This system is developed since 1996.
 - [organicmaps/organicmaps](https://github.com/organicmaps/organicmaps) - 🍃 Organic Maps is a free Android & iOS offline maps app for more than 12M travelers, tourists, hikers, and cyclists. It uses crowd-sourced OpenStreetMap data and is developed with love by the communit
 - [mkckr0/audio-share](https://github.com/mkckr0/audio-share) - Audio Share can share Windows/Linux computer's audio to Android phone over network, so your phone becomes the speaker of computer. (You needn't buy a new speaker😄.)
@@ -2317,6 +2320,7 @@
 
 ## data-engineering 
 
+- [ranggatimotius/duckdb-production-elt-kit](https://github.com/ranggatimotius/duckdb-production-elt-kit) - Benchmarked Python/Pandas ETL vs DuckDB 2.0 SQL Medallion ELT starter kit (14.68M rows in 2 GB cap) with live multi-city GBFS ingestion, multi-target exporters, CI/CD, Docker, and a Power BI PBIP temp
 - [rpbouman/huey](https://github.com/rpbouman/huey) - Browser-based data analytics & BI with DuckDB-WASM. Privacy-first: your data stays local; no server required.
 - [dathere/qsv](https://github.com/dathere/qsv) - Blazing-fast, Neuro-symbolic Data-Wrangling toolkit
 - [andkret/Cookbook](https://github.com/andkret/Cookbook) - The Data Engineering Cookbook
@@ -2514,7 +2518,7 @@
 - [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) - Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
 - [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) - A skill to stop your coding agent from burying the answer. ADHD-friendly output.
 - [C5H12O5/TextGO](https://github.com/C5H12O5/TextGO) - A customizable text selection popup tool
-- [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) - Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.
+- [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) - Open-source agent for terminal, web, and desktop. Contributions always welcome!
 - [linny006/trending-claude-skills](https://github.com/linny006/trending-claude-skills) - Auto-updated leaderboard of trending claude-skills and AI agent repos, refreshed every 15 minutes
 - [insidegui/AssetCatalogTinkerer](https://github.com/insidegui/AssetCatalogTinkerer) - An app that lets you open .car files and browse/extract their images.
 - [yamadashy/repomix](https://github.com/yamadashy/repomix) - 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like C
@@ -2565,7 +2569,7 @@
 - [earayu/Mingle](https://github.com/earayu/Mingle) - Bring your agent companion into the chat apps you already use. Runs on your machine, no server.
 - [TranslucentTB/TranslucentTB](https://github.com/TranslucentTB/TranslucentTB) - A lightweight utility that makes the Windows taskbar translucent/transparent.
 - [langbot-app/LangBot](https://github.com/langbot-app/LangBot) - AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Int
-- [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) - 在任意聊天工具中，打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI fe
+- [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) - 在任意聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI fea
 - [miranda-ng/miranda-ng](https://github.com/miranda-ng/miranda-ng) - Miranda NG: Next Generation of Miranda IM
 - [lncrawl/lightnovel-crawler](https://github.com/lncrawl/lightnovel-crawler) - Generate and download e-books from online sources.
 - [satorijs/satori-app](https://github.com/satorijs/satori-app) - The Universal Messenger
@@ -2608,7 +2612,7 @@
 - [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar) - ⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI     舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报
 - [lufox-digital/timetracker](https://github.com/lufox-digital/timetracker) - Self-hosted team time tracking (Symfony 8 + SolidJS) with Jira Server/Cloud sync, LDAP/AD login, passkeys & 2FA, scoped API tokens, and XLSX export.
 - [xerrors/Yuxi](https://github.com/xerrors/Yuxi) - 可私有部署的多租户企业智能体基座：统一 RAG、知识图谱、多智能体、MCP/Skills、沙盒与权限管理。Yuxi = Cloud Agents + Knowledge RAG, Self-hosted knowledge agent platform for RAG, knowledge graphs and multi-agent workflows.
-- [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) - 在任意聊天工具中，打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI fe
+- [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) - 在任意聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI fea
 - [AnotiaWang/deepfolio](https://github.com/AnotiaWang/deepfolio) - AI deep-research agent that turns any question into a cited report: plans searches, reads real sources, verifies evidence. Self-hosted, multi-provider, Docker-ready.
 - [sameersbn/docker-redmine](https://github.com/sameersbn/docker-redmine) - Docker Image for Redmine
 - [Dokploy/dokploy](https://github.com/Dokploy/dokploy) - Open Source Alternative to Vercel, Netlify and Heroku.
@@ -3199,7 +3203,6 @@
 - [linny006/trending-claude-skills](https://github.com/linny006/trending-claude-skills) - Auto-updated leaderboard of trending claude-skills and AI agent repos, refreshed every 15 minutes
 - [liyupi/ai-guide](https://github.com/liyupi/ai-guide) - 程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、Prompt 提示词大全、AI 知识百科（Agent Skills / RAG / MCP / A2A）、AI 编程教程（Harness Engineering）、AI 工具用法（Cu
 - [yamadashy/repomix](https://github.com/yamadashy/repomix) - 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like C
-- [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) - Learn AI Engineering! Learn it. Build it. Ship it for others.
 - [dyad-sh/dyad](https://github.com/dyad-sh/dyad) - Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit / Bolt alternative 🌟 Star if you like it!
 - [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) - Implement a ChatGPT-like LLM in PyTorch from scratch, step by step
 - [tensorzero/tensorzero](https://github.com/tensorzero/tensorzero) - TensorZero is an open-source LLMOps platform that unifies an LLM gateway, observability, evaluation, optimization, and experimentation.
@@ -3743,7 +3746,7 @@
 - [caddyserver/caddy](https://github.com/caddyserver/caddy) - Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS
 - [CosminMihuMDC/KtorMonitor](https://github.com/CosminMihuMDC/KtorMonitor) - Powerful tool to monitor Ktor Client, OkHttp and http4k requests and responses, making it easier to debug and analyze network communication.
 - [igoogolx/lux](https://github.com/igoogolx/lux) - A light desktop proxy app
-- [curl/curl](https://github.com/curl/curl) - A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SF
+- [curl/curl](https://github.com/curl/curl) - A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, 
 - [owntracks/android](https://github.com/owntracks/android) - OwnTracks Android App
 - [TheWaWaR/simple-http-server](https://github.com/TheWaWaR/simple-http-server) - Simple http server in Rust (Windows/Mac/Linux)
 - [rofl0r/proxychains-ng](https://github.com/rofl0r/proxychains-ng) - proxychains ng (new generation) - a preloader which hooks calls to sockets in dynamically linked programs and redirects it through one or more socks/http proxies. continuation of the unmaintained prox
@@ -3756,7 +3759,7 @@
 
 - [hoochanlon/fq-book](https://github.com/hoochanlon/fq-book) - 📖《这本书能让你连接互联网》 详细阐述代理、隧道、VPN运作过程，并对GFW策略如：地址端口封锁、服务器缓存投毒、数字验证攻击、SSL连接阻断做相关的原理说明
 - [caddyserver/caddy](https://github.com/caddyserver/caddy) - Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS
-- [curl/curl](https://github.com/curl/curl) - A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SF
+- [curl/curl](https://github.com/curl/curl) - A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, 
 - [mwarning/trigger](https://github.com/mwarning/trigger) - Android app to lock/unlock/ring doors. Supports generic HTTPS/SSH/Bluetooth/MQTT and Nuki Smartlock.
 - [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed) - A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.
 
@@ -3801,6 +3804,7 @@
 
 ## ios 
 
+- [Wlaina/Ifboard](https://github.com/Wlaina/Ifboard) - 手机和电脑通用的中文输入法（Android / Windows / iOS 测试版）。全拼、双拼、滑行输入、盲打纠错，剪贴板、词库和文件加密互通。开源，没有广告，不上传你打的字。
 - [cogwheel0/conduit](https://github.com/cogwheel0/conduit) - Native iOS and Android client for Open WebUI, LibreChat, direct OpenAI-compatible and Ollama endpoints, and Hermes agents, with a desktop app for macOS, Windows and Linux.
 - [margelo/react-native-vision-camera](https://github.com/margelo/react-native-vision-camera) - 📸 A powerful, high-performance React Native Camera library.
 - [murongg/cove](https://github.com/murongg/cove) - Lightweight pure-Go native desktop workspace for running multiple AI coding agents in parallel across isolated Git worktrees, with native iOS & Android sync.
@@ -4141,6 +4145,7 @@
 
 ## jetpack-compose 
 
+- [Cyletix/CyIME](https://github.com/Cyletix/CyIME) - CyIME 输入法：Android 中文输入法（Rime），26 键/九键/双拼/五笔/手写/离线语音/字幕模式。致力于做出世界上最好的输入法 | Chinese keyboard for Android
 - [Lifky/Flikky](https://github.com/Lifky/Flikky) - Local-area-network file & message transfer between Android phone and any browser. Zero install, offline, secure.
 - [YeKongYQ0205/yekong-english](https://github.com/YeKongYQ0205/yekong-english) - 夜空英语 · Android 离线背词应用，支持随身听、锁屏跟读、悬浮条、桌面小组件和自定义词书。
 - [renyijiu/tune-roam](https://github.com/renyijiu/tune-roam) - 随声 / Tune Roam — Android-first internet radio (Kotlin Multiplatform, Compose, Media3, Radio Browser)
@@ -4283,6 +4288,7 @@
 
 ## kotlin 
 
+- [Cyletix/CyIME](https://github.com/Cyletix/CyIME) - CyIME 输入法：Android 中文输入法（Rime），26 键/九键/双拼/五笔/手写/离线语音/字幕模式。致力于做出世界上最好的输入法 | Chinese keyboard for Android
 - [YeKongYQ0205/yekong-english](https://github.com/YeKongYQ0205/yekong-english) - 夜空英语 · Android 离线背词应用，支持随身听、锁屏跟读、悬浮条、桌面小组件和自定义词书。
 - [thejaustin/ShizukuPlus](https://github.com/thejaustin/ShizukuPlus) - Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.
 - [komi-store/komi-store](https://github.com/komi-store/komi-store) - 🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.
@@ -4308,7 +4314,7 @@
 - [readium/kotlin-toolkit](https://github.com/readium/kotlin-toolkit) - A toolkit for ebooks, audiobooks and comics written in Kotlin
 - [Hamza417/Inure](https://github.com/Hamza417/Inure) - An elegant and beautiful premium Android app manager with Root and Shizuku support, a built-in terminal, analytics, virustotal, debloat, stats and various other features with a custom theme engine, de
 - [DrewCarlson/TorrentSearch-Kotlin](https://github.com/DrewCarlson/TorrentSearch-Kotlin) - Kotlin multiplatform torrent provider search client
-- [shubham0204/SmolChat-Android](https://github.com/shubham0204/SmolChat-Android) - Running any GGUF SLMs/LLMs locally, on-device in Android
+- [shubham0204/SmolChat-Android](https://github.com/shubham0204/SmolChat-Android) - Run GGUF small language models completely offline on Android — with Hugging Face Hub, voice input, Quick Actions, and a built-in OpenAI-compatible server.
 - [CosminMihuMDC/KtorMonitor](https://github.com/CosminMihuMDC/KtorMonitor) - Powerful tool to monitor Ktor Client, OkHttp and http4k requests and responses, making it easier to debug and analyze network communication.
 - [tuskyapp/Tusky](https://github.com/tuskyapp/Tusky) - An Android client for the microblogging server Mastodon
 - [spacecowboy/Feeder](https://github.com/spacecowboy/Feeder) - Android feed reader app
@@ -4521,7 +4527,7 @@
 - [kasper9n/cpc](https://github.com/kasper9n/cpc) - Text calculator with support for units and conversion
 - [jummania/Analogue-Watch](https://github.com/jummania/Analogue-Watch) - Analog Clock Library is a customizable Android library that displays time in a traditional analog format. Easily integrate a stylish analog clock into your app with adjustable colors, markers, hand st
 - [FreeRDP/FreeRDP](https://github.com/FreeRDP/FreeRDP) - FreeRDP is a free remote desktop protocol library and clients
-- [curl/curl](https://github.com/curl/curl) - A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SF
+- [curl/curl](https://github.com/curl/curl) - A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, 
 - [pandulapeter/beagle](https://github.com/pandulapeter/beagle) - A smart, reliable, and highly customizable debug menu library for Android apps that supports screen recording, network activity logging, and many other useful features.
 - [apache/pdfbox](https://github.com/apache/pdfbox) - Mirror of Apache PDFBox
 - [DiamonWoo/Laosheng.top](https://github.com/DiamonWoo/Laosheng.top) - 老生常谈，节约您的搜寻时间。Laosheng.top 一带一路民间站，全球免费云媒体，五大洲的报纸、电视、通讯社；The Belt and Road Cloud Media。　外交国别速查表，央企股票全家福。高等院校三千所，国际组织四大类。　中国法律简目，大萌法律读本。老生常谈排行榜，难搜到的好网站。　LSIP 大规模集成网页。😤
@@ -4733,7 +4739,7 @@
 - [Mai-with-u/MaiBot](https://github.com/Mai-with-u/MaiBot) - MaiSaka, an LLM-based intelligent agent, is a digital lifeform devoted to understanding you and interacting in the style of a real human. She does not pursue perfection, nor does she seek efficiency; 
 - [skyzhao1223/zspace-cli](https://github.com/skyzhao1223/zspace-cli) - Agent Skill + zero-config CLI/SDK/MCP for ZSpace (极空间) NAS — no password, no SSH
 - [infinition/langolier](https://github.com/infinition/langolier) - Local knowledge studio. Index your documents, code, video and voice notes, then get answers with citations from a local or cloud model. Export any assistant as a standalone chatbot.
-- [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) - Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.
+- [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) - Open-source agent for terminal, web, and desktop. Contributions always welcome!
 - [Fosowl/agenticSeek](https://github.com/Fosowl/agenticSeek) - Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browses the web, and code for the sole cost of electricity.
 - [liyupi/ai-guide](https://github.com/liyupi/ai-guide) - 程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、Prompt 提示词大全、AI 知识百科（Agent Skills / RAG / MCP / A2A）、AI 编程教程（Harness Engineering）、AI 工具用法（Cu
 - [theJayTea/WritingTools](https://github.com/theJayTea/WritingTools) - The world's smartest system-wide grammar assistant; a better version of the Apple Intelligence Writing Tools. Works on Windows, Linux, & macOS, with the free Gemini API, local LLMs, & more.
@@ -4783,7 +4789,7 @@
 - [Skythinker616/gpt-assistant-android](https://github.com/Skythinker616/gpt-assistant-android) - 【新增智能体模式】安卓端全场景GPT助手，可用音量键唤起并进行语音交流，支持联网、拍照、模板、附件解析、智能体模式等 | GPT assistant for Android, activated via volume keys for voice interaction, supporting features such as networking, taking photos, template
 - [liguodongiot/llm-action](https://github.com/liguodongiot/llm-action) - 本项目旨在分享大模型相关技术原理以及实战经验（大模型工程化、大模型应用落地）
 - [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) - Implement a ChatGPT-like LLM in PyTorch from scratch, step by step
-- [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) - 在任意聊天工具中，打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI fe
+- [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) - 在任意聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI fea
 - [zilliztech/deep-searcher](https://github.com/zilliztech/deep-searcher) - Open Source Deep Research Alternative to Reason and Search on Private Data. Written in Python.
 - [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx) - Open Source AI Platform - AI Chat with advanced features that works with every LLM
 - [neuml/txtai](https://github.com/neuml/txtai) - 💡 All-in-one AI framework for semantic search, LLM orchestration and language model workflows
@@ -4945,6 +4951,7 @@
 - [GaMa87/gall](https://github.com/GaMa87/gall) - ⚡ The file manager for keyboard lovers. Find any file in milliseconds, search inside every file, compare code, Excel sheets and photos side by side, see Git status, use Vim keys and undo anything. Mil
 - [yuxino/Mimi](https://github.com/yuxino/Mimi) - 把电脑或麦克风声音转成实时翻译字幕。Live translated subtitles from computer or microphone audio.
 - [01UNCLEDOG01/TokenTracker-Plus](https://github.com/01UNCLEDOG01/TokenTracker-Plus) - Windows/Mac 本地优先的 AI Token 用量追踪桌面端：60 款 AI 工具一键挂账、实时 tok/s、会话拓扑下钻、8 阶热力图、37 家限额卡、95 家福利指南、74 枚离线成就——100% 本地运行，无需账号与 API Key。MIT 开源。Local-first AI token usage tracker for Windows & macOS.
+- [Fantasy1316/deskflow-ddc](https://github.com/Fantasy1316/deskflow-ddc) - Cross-platform desktop app powered by Deskflow and DDC/CI for sharing one monitor, keyboard, and mouse between two computers — with hotkey input switching, edge-crossing, and clipboard sharing for mac
 - [yetone/magpie](https://github.com/yetone/magpie) - Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
 - [prasenjithiwale/edge-notes](https://github.com/prasenjithiwale/edge-notes) - A notes, tasks, focus and clipboard widget that lives on the edge of your screen. Frosted glass, encrypted, local-only. macOS, Windows, Linux.
 - [shaztechio/bunyi-app](https://github.com/shaztechio/bunyi-app) - Local, no-terminal desktop text-to-speech using Qwen3-TTS, for non-technical users: models auto-download with a progress bar, three modes (preset voices, voice design, voice cloning), and outputs are 
@@ -4972,7 +4979,7 @@
 - [robertZaufall/mindmanager_ai](https://github.com/robertZaufall/mindmanager_ai) - MindManager AI Integration on Windows and macOS
 - [lukehaas/RunJS](https://github.com/lukehaas/RunJS) - RunJS is a JavaScript playground for macOS, Windows and Linux. Write code with instant feedback and access to Node.js and browser APIs.
 - [vicinaehq/vicinae](https://github.com/vicinaehq/vicinae) - A focused launcher for your desktop - native, fast, extensible
-- [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot) - Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OC
+- [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot) - A free, open-source screenshot tool and screen recorder for Windows and macOS. Take scrolling screenshots, annotate them, and pin them above other windows. Built-in tools include offline OCR and scree
 - [ring-lang/ring](https://github.com/ring-lang/ring) - A simple, lightweight, flexible, embeddable, portable and multi-paradigm dynamic programming language for developing applications, tools, and domain-specific languages
 - [bggRGjQaUbCoE/PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus) - PiliPlus
 - [feschber/lan-mouse](https://github.com/feschber/lan-mouse) - mouse & keyboard sharing via LAN
@@ -5219,9 +5226,10 @@
 
 ## mcp 
 
+- [ThomasRohde/ternlet](https://github.com/ThomasRohde/ternlet) - Ternlet is a Windows browser where you and your AI agent work on the same page. Built with Rust, GPUI, WebView2 and WebMCP.
 - [budtmo/docker-android](https://github.com/budtmo/docker-android) - Android in docker solution with noVNC supported, video recording, mcp server and AI-agent
 - [Poy-Coder/Trellis](https://github.com/Poy-Coder/Trellis) - Windows 和 macOS 本地优先的多 Agent 工作台，统一跟进会话任务、记忆、长期维护、产物与交接。A local-first desktop hub for AI agents, tasks, memory and handoffs.
-- [harlliu/HaroMemory](https://github.com/harlliu/HaroMemory) - Vectorless, Prefix-KV-Cached hierarchical long-term memory engine for AI Agents (Rust, single SQLite file, 886 KB iOS arm64 SDK, native MCP server). Zero vector DB, zero embeddings — 86.7% on LongMemE
+- [harlliu/HaroMemory](https://github.com/harlliu/HaroMemory) - Vectorless, Prefix-KV-Cached hierarchical long-term memory engine for AI Agents (Rust, single SQLite, 886 KB iOS SDK, MCP). Zero vector DB — 89.4% LongMemEval-S (500), 85.5% LoCoMo (1,540),       84x 
 - [mearlhq/mearl](https://github.com/mearlhq/mearl) - Let AI agents verify web, desktop & mobile. Start in signed-in Chrome (CLI/Skill/MCP) to operate, debug & mock APIs; desktop & phones via optional Providers.
 - [847850277/shrimp-memory](https://github.com/847850277/shrimp-memory) - Own Your Memory. Local-first Rust MCP temporal memory server that distills AI coding sessions into versioned, traceable knowledge trees (SQLite / MySQL).
 - [Soodok/Deepseek-Harness-Local-Android](https://github.com/Soodok/Deepseek-Harness-Local-Android) - Run the DeepSeek Harness AI agent natively on Android — no root, no Termux, extension center included | 手机本地运行 DeepSeek Agent，免 Root 免 Termux
@@ -5235,7 +5243,7 @@
 - [KKKKhazix/AIHOT](https://github.com/KKKKhazix/AIHOT) - 一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。
 - [skyzhao1223/zspace-cli](https://github.com/skyzhao1223/zspace-cli) - Agent Skill + zero-config CLI/SDK/MCP for ZSpace (极空间) NAS — no password, no SSH
 - [silverstein/minutes](https://github.com/silverstein/minutes) - Open-source, local-first Granola/Otter alternative that Claude Code, Codex, Cursor, and any MCP client can query. Meetings, calls, and voice memos transcribed on-device into markdown you own.
-- [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) - Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.
+- [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) - Open-source agent for terminal, web, and desktop. Contributions always welcome!
 - [liyupi/ai-guide](https://github.com/liyupi/ai-guide) - 程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、Prompt 提示词大全、AI 知识百科（Agent Skills / RAG / MCP / A2A）、AI 编程教程（Harness Engineering）、AI 工具用法（Cu
 - [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) - Chrome DevTools for coding agents
 - [yamadashy/repomix](https://github.com/yamadashy/repomix) - 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like C
@@ -5272,7 +5280,7 @@
 - [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) - Playwright MCP server
 - [bytedance/UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop) - The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra
 - [xerrors/Yuxi](https://github.com/xerrors/Yuxi) - 可私有部署的多租户企业智能体基座：统一 RAG、知识图谱、多智能体、MCP/Skills、沙盒与权限管理。Yuxi = Cloud Agents + Knowledge RAG, Self-hosted knowledge agent platform for RAG, knowledge graphs and multi-agent workflows.
-- [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) - 在任意聊天工具中，打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI fe
+- [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) - 在任意聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI fea
 - [iwe-org/iwe](https://github.com/iwe-org/iwe) - Markdown knowledge graph — persistent memory for you and your AI agents
 - [moyangzhan/langchain4j-aideepin](https://github.com/moyangzhan/langchain4j-aideepin) - AI 应用平台（聊天、绘画、知识库、工作流、 MCP服务市场、语音输入输出、长期记忆） | AI application platform (Chat,Draw,RAG,Workflow,MCP marketplace, ASR,TTS, Long-term memory etc)
 - [papersgpt/papersgpt-for-zotero](https://github.com/papersgpt/papersgpt-for-zotero) - AI research agent for Zotero — Deep Research, chat with PDFs, whole-library search, literature review, AutoPilot. GPT-6.3, Claude Opus/Sonnet 5.6, Minimax M4, 30+ LLMs or fully local. MCP server built
@@ -5290,6 +5298,7 @@
 - [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) - YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
 - [netdata/netdata](https://github.com/netdata/netdata) - Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfi
 - [drawdb-io/drawdb](https://github.com/drawdb-io/drawdb) - Free, simple, and intuitive online database diagram editor and SQL generator.
+- [githubXiaowangzi/NP-Manager](https://github.com/githubXiaowangzi/NP-Manager) - NP管理器：Apk控制流混淆；Apk-Dex2C；Res资源混淆；Dex、jar、smali文件的相互转换； Dex、Pdf文件合并； Apk、dex、jar混淆和字符串加密； Apk签名、共存； Res资源混淆； Dex、AXML、ARSC文件编辑及翻译；字符串加密(Apk、dex)；  axml反编译/回编译； 一键LOG添加； 一键添加字符串解密LOG，Dex文件换包名； 一键添加禁止截屏，
 - [open-webui/open-webui](https://github.com/open-webui/open-webui) - User-friendly AI Interface (Supports Ollama, OpenAI API, ...)
 - [the-open-agent/openagent](https://github.com/the-open-agent/openagent) - ⚡️next-generation personal AI assistant powered by LLM, RAG and agent loops, supporting computer-use, browser-use and coding agent, demo: https://demo.openagentai.org
 - [electerm/electerm](https://github.com/electerm/electerm) - Free and open-sourced terminal/ssh/sftp/ftp/telnet/serialport/RDP/VNC/Spice client(Linux, Mac, Windows, Android, HarmonyOS, iOS)
@@ -5704,6 +5713,7 @@
 - [ObsidianToAnki/Obsidian_to_Anki](https://github.com/ObsidianToAnki/Obsidian_to_Anki) - Script to add flashcards from text/markdown files to Anki
 - [khoj-ai/khoj](https://github.com/khoj-ai/khoj) - Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal AI (gpt, claude, gemi
 - [ilse-langnar/notebook](https://github.com/ilse-langnar/notebook) - Tool for Thought. ʚɞ
+- [PKM-er/Obsidian-Surfing](https://github.com/PKM-er/Obsidian-Surfing) - An Obsidian plugin that lets you browse the web within Obsidian.
 - [Ellpeck/ObsidianCustomFrames](https://github.com/Ellpeck/ObsidianCustomFrames) - An Obsidian plugin that turns web apps into panes using iframes with custom styling. Also comes with presets for Google Keep, Todoist and more.
 - [jsmorabito/obsidian-commander](https://github.com/jsmorabito/obsidian-commander) - Commander - Obsidian Plugin | Add Commands to every part of Obsidian's user interface
 - [windingwind/zotero-better-notes](https://github.com/windingwind/zotero-better-notes) - Everything about note management. All in Zotero.
@@ -5735,6 +5745,7 @@
 - [blacksmithgu/datacore](https://github.com/blacksmithgu/datacore) - Work-in-progress successor to Dataview with a focus on UX and speed.
 - [ObsidianToAnki/Obsidian_to_Anki](https://github.com/ObsidianToAnki/Obsidian_to_Anki) - Script to add flashcards from text/markdown files to Anki
 - [khoj-ai/khoj](https://github.com/khoj-ai/khoj) - Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal AI (gpt, claude, gemi
+- [PKM-er/Obsidian-Surfing](https://github.com/PKM-er/Obsidian-Surfing) - An Obsidian plugin that lets you browse the web within Obsidian.
 - [jsmorabito/obsidian-commander](https://github.com/jsmorabito/obsidian-commander) - Commander - Obsidian Plugin | Add Commands to every part of Obsidian's user interface
 - [windingwind/zotero-better-notes](https://github.com/windingwind/zotero-better-notes) - Everything about note management. All in Zotero.
 - [st3v3nmw/obsidian-spaced-repetition](https://github.com/st3v3nmw/obsidian-spaced-repetition) - Fight the forgetting curve by reviewing flashcards & entire notes on Obsidian
@@ -5765,6 +5776,7 @@
 - [ivan-lednev/obsidian-day-planner](https://github.com/ivan-lednev/obsidian-day-planner) - An Obsidian plugin for day planning with a clean UI and a simple task format
 - [SilentVoid13/Templater](https://github.com/SilentVoid13/Templater) - A template plugin for obsidian
 - [ObsidianToAnki/Obsidian_to_Anki](https://github.com/ObsidianToAnki/Obsidian_to_Anki) - Script to add flashcards from text/markdown files to Anki
+- [PKM-er/Obsidian-Surfing](https://github.com/PKM-er/Obsidian-Surfing) - An Obsidian plugin that lets you browse the web within Obsidian.
 - [Ellpeck/ObsidianCustomFrames](https://github.com/Ellpeck/ObsidianCustomFrames) - An Obsidian plugin that turns web apps into panes using iframes with custom styling. Also comes with presets for Google Keep, Todoist and more.
 - [jsmorabito/obsidian-commander](https://github.com/jsmorabito/obsidian-commander) - Commander - Obsidian Plugin | Add Commands to every part of Obsidian's user interface
 - [st3v3nmw/obsidian-spaced-repetition](https://github.com/st3v3nmw/obsidian-spaced-repetition) - Fight the forgetting curve by reviewing flashcards & entire notes on Obsidian
@@ -5782,7 +5794,7 @@
 - [prasenjithiwale/edge-notes](https://github.com/prasenjithiwale/edge-notes) - A notes, tasks, focus and clipboard widget that lives on the edge of your screen. Frosted glass, encrypted, local-only. macOS, Windows, Linux.
 - [Debian/dcs](https://github.com/Debian/dcs) - Debian Code Search (codesearch.debian.net) is a search engine that searches through all the 130 GB of open source software that is included in Debian. Supports regular expressions!
 - [ningbainb/deepseek-harness-desktop](https://github.com/ningbainb/deepseek-harness-desktop) - Open-source AI desktop workspace built on DeepSeek Harness, with local memory, Pilot workflows, and project automation. Windows, macOS, and Linux.
-- [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) - Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.
+- [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) - Open-source agent for terminal, web, and desktop. Contributions always welcome!
 - [Laxcorp-Research/project-raven](https://github.com/Laxcorp-Research/project-raven) - Open-source AI meeting copilot - real-time transcription, echo cancellation, and AI assistance. Captures system audio + mic, cancels echo via WebRTC AEC3, transcribes with Deepgram, and gives you Clau
 - [domoticz/domoticz](https://github.com/domoticz/domoticz) - Free open source home automation system for Linux, Windows, Raspberry Pi. Supports Z-Wave, Zigbee, MQTT, and 150+ devices.
 - [VladSez/easy-invoice-pdf](https://github.com/VladSez/easy-invoice-pdf) - Free, open-source invoice generator that runs entirely in your browser. No account, no server: fill in the form and download a PDF invoice. 120+ currencies, 13 PDF languages.
@@ -5861,7 +5873,7 @@
 - [kizuna-ai-lab/sokuji](https://github.com/kizuna-ai-lab/sokuji) - Real-time two-way speech translation for bilingual meetings — auto-detects the spoken language and translates both directions, cloud or fully offline on-device. Desktop (Windows · macOS · Linux) + bro
 - [liyupi/ai-guide](https://github.com/liyupi/ai-guide) - 程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、Prompt 提示词大全、AI 知识百科（Agent Skills / RAG / MCP / A2A）、AI 编程教程（Harness Engineering）、AI 工具用法（Cu
 - [Laxcorp-Research/project-raven](https://github.com/Laxcorp-Research/project-raven) - Open-source AI meeting copilot - real-time transcription, echo cancellation, and AI assistance. Captures system audio + mic, cancels echo via WebRTC AEC3, transcribes with Deepgram, and gives you Clau
-- [bytedoger/awesome-OpenPrice](https://github.com/bytedoger/awesome-OpenPrice) - 开源 AI 订阅与 API 中转站比价平台｜实时对比 Gemini (Pro/Ultra/反重力)、ChatGPT Plus/Pro、Claude Pro/Max、Grok、Cursor 全网底价、App Store 低价区与 API 倍率延迟 | Open-source AI Subscription & LLM API Price Tracker
+- [bytedoger/awesome-OpenPrice](https://github.com/bytedoger/awesome-OpenPrice) - 全网 AI 订阅渠道比价与 API 中转站实测推荐｜对比 Gemini (学生认证/Pro/Ultra/反重力)、ChatGPT Plus/Pro、Claude Pro/Max、Grok、Cursor 底价、App Store 低价区与 API 倍率缓存延迟 | AI Subscription & LLM API Price Tracker
 - [yamadashy/repomix](https://github.com/yamadashy/repomix) - 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like C
 - [thewh1teagle/vibe](https://github.com/thewh1teagle/vibe) - Transcribe on your own!
 - [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) - Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing
@@ -5880,7 +5892,7 @@
 - [vllm-project/vllm](https://github.com/vllm-project/vllm) - A high-throughput and memory-efficient inference and serving engine for LLMs
 - [Aider-AI/aider](https://github.com/Aider-AI/aider) - aider is AI pair programming in your terminal
 - [souzatharsis/podcastfy](https://github.com/souzatharsis/podcastfy) - An Open Source Python alternative to NotebookLM's podcast feature: Transforming Multimodal Content into Captivating Multilingual Audio Conversations with GenAI
-- [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) - 在任意聊天工具中，打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI fe
+- [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) - 在任意聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI fea
 - [zilliztech/deep-searcher](https://github.com/zilliztech/deep-searcher) - Open Source Deep Research Alternative to Reason and Search on Private Data. Written in Python.
 - [minrag/minRAG](https://github.com/minrag/minRAG) - minRAG is a RAG system that starts from scratch, pursuing the ultimate simplicity and power. It consists of no more than 10,000 lines of code, requires no installation, and can be launched with a doub
 - [sigoden/aichat](https://github.com/sigoden/aichat) - All-in-one LLM CLI tool featuring Shell Assistant, Chat-REPL, RAG, AI Tools & Agents, with access to OpenAI, Claude, Gemini, Ollama, Groq, and more.
@@ -5933,7 +5945,6 @@
 ## operating-system 
 
 - [ParkerrDev/TempleOS-Web](https://github.com/ParkerrDev/TempleOS-Web) - TempleOS online in your browser: powered by Holy Emulator (HEMU), an x86-64 emulator built in HolyC and WebAssembly.
-- [turkaysoft/glow](https://github.com/turkaysoft/glow) - Advanced System Analysis Software
 - [redox-os/redox](https://github.com/redox-os/redox) - Mirror of https://gitlab.redox-os.org/redox-os/redox
 - [HeyPuter/puter](https://github.com/HeyPuter/puter) - 🌐 The Internet Computer! Free, Open-Source, and Self-Hostable.
 - [owlman/CS_StudyNotes](https://github.com/owlman/CS_StudyNotes) - 基于 Obsidian 系统构建的计算机专业学习/研究笔记
@@ -5955,6 +5966,8 @@
 
 ## others 
 
+- [daniel-open/english](https://github.com/daniel-open/english) - 美式英语练习 · KK 音标跟读和 3000 常用词
+- [ljwrer/my-booklex](https://github.com/ljwrer/my-booklex) - Local-first desktop app for analyzing English vocabulary in EPUB/TXT books: CEFR levels, frequencies, offline dictionary, example sentences, and pronunciation.
 - [chengdongqing/WeChat](https://github.com/chengdongqing/WeChat) - A compact, high-performance local area network (LAN) communication android application. Features include real-time audio/video calls, text messaging, emoji/file/location/contact/music sharing. Support
 - [anthropics/rattle](https://github.com/anthropics/rattle) - 
 - [lyfZhixing/winfloat](https://github.com/lyfZhixing/winfloat) - 
@@ -5986,7 +5999,6 @@
 - [lalakii/MouseClickTool](https://github.com/lalakii/MouseClickTool) - 简单好用的鼠标连点器，体积小巧，性能好好的~鼠标连点器。当前版本20KB，在线版(minimal)仅5KB。
 - [arkane-systems/mousejiggler](https://github.com/arkane-systems/mousejiggler) - Mouse Jiggler is a very simple piece of software whose sole function is to "fake" mouse input to Windows, and jiggle the mouse pointer back and forth.
 - [mgth/LittleBigMouse](https://github.com/mgth/LittleBigMouse) - DPI Aware mouse move across screens
-- [Fantasy1316/deskflow-ddc](https://github.com/Fantasy1316/deskflow-ddc) - Cross-platform desktop app powered by Deskflow and DDC/CI for sharing one monitor, keyboard, and mouse between two computers — with hotkey input switching, edge-crossing, and clipboard sharing for mac
 - [storytold/craft-anything](https://github.com/storytold/craft-anything) - Craft Anything: understand how any software works, and craft your own.
 - [pblop/asxxxx](https://github.com/pblop/asxxxx) - mirror of Alan Baldwin's ASxxxx cross assemblers https://shop-pdp.net/ashtml/asxxxx.php
 - [hashiohiro/nagi-text-editor](https://github.com/hashiohiro/nagi-text-editor) - A lightweight IDE for Windows with Vim keybindings
@@ -6680,7 +6692,6 @@
 - [zzzzqs/kuaishou-live-barrage](https://github.com/zzzzqs/kuaishou-live-barrage) - 快手直播 弹幕、礼物抓取，websocket协议解密
 - [sky2fly/Douyin](https://github.com/sky2fly/Douyin) - 抖音 直播录制自动 包含弹幕 显示热力图
 - [muzuiget/niconvert](https://github.com/muzuiget/niconvert) - 弹幕转换工具
-- [githubXiaowangzi/NP-Manager](https://github.com/githubXiaowangzi/NP-Manager) - Apk控制流混淆；Apk-Dex2C；Res资源混淆；Dex、jar、smali文件的相互转换； Dex、Pdf文件合并； Apk、dex、jar混淆和字符串加密； Apk签名、共存； Res资源混淆； Dex、AXML、ARSC文件编辑及翻译；字符串加密(Apk、dex)；  一键添加Xposed检测，一键添加弹窗、对话框； axml反编译/回编译； 一键LOG添加； 一键添加字符串解密LOG，
 - [THU-MIG/yolov10](https://github.com/THU-MIG/yolov10) - YOLOv10: Real-Time End-to-End Object Detection [NeurIPS 2024]
 - [kamui-fin/yt-to-anki](https://github.com/kamui-fin/yt-to-anki) - Simple anki addon to generate decks from youtube videos
 - [Sirozha1337/faster-auto-subtitle](https://github.com/Sirozha1337/faster-auto-subtitle) - Automatically generate, translate and overlay subtitles for any video.
@@ -6693,7 +6704,7 @@
 - [caiguanhao/dylive](https://github.com/caiguanhao/dylive) - Utilities to watch Douyin live streams. 观看抖音直播工具
 - [AndroidCoderPeng/DailyTask](https://github.com/AndroidCoderPeng/DailyTask) - 自动打卡（无人值守方案，非目标应用数据修改方案！）
 - [wujunwei928/edge-tts-go](https://github.com/wujunwei928/edge-tts-go) - 基于微软 edge 浏览器的大声朗读接口，开发的TTS 文字转语音 Golang 工具，包含晓晓、云扬、云希等“网红主播”
-- [OpenBMB/MiniCPM-V](https://github.com/OpenBMB/MiniCPM-V) - See, hear, and interact on your local devices.
+- [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o) - See, hear and speak while thinking and acting.
 - [gaboolic/rime-shuangpin-fuzhuma](https://github.com/gaboolic/rime-shuangpin-fuzhuma) - 墨奇音形，打造最强双拼辅助码rime输入方案，让天下双拼用户人人用得上辅助码。基于雾凇-白霜词库，支持小鹤双拼、自然码双拼、搜狗双拼、微软双拼等多种双拼，辅助码支持墨奇码（原创拆分开源支持十万字）、自然码部首辅、小鹤音形（鹤形辅）等，支持双拼和辅助码之间排列组合，支持整句/字词输入。不认识的字可以笔画、部件拆字、仓颉码反查。支持aw、aj模式输入英文、日文，支持双拼并击输入、emoji、快符、日期
 - [gpxstudio/gpxstudio.github.io](https://github.com/gpxstudio/gpxstudio.github.io) - The online GPX file editor
 - [Jekahome/grammar_of_english](https://github.com/Jekahome/grammar_of_english) - Grammar of English
@@ -7036,7 +7047,6 @@
 - [LeaVerou/rety](https://github.com/LeaVerou/rety) - Record typing on one or more editors and replay it at will, to simulate live coding
 - [todotxt/todo.txt](https://github.com/todotxt/todo.txt) - ‼️ A complete primer on the whys and hows of todo.txt.
 - [revezone/revezone](https://github.com/revezone/revezone) - A lightweight local-first graphic-centric  productivity tool to build your second brain. Supporting Excalidraw/Tldraw whiteboard and notion-like note. 一款以图形为中心、轻量级、本地优先的用于构建第二大脑的效率工具。支持 Excalidraw、Tld
-- [PKM-er/Obsidian-Surfing](https://github.com/PKM-er/Obsidian-Surfing) - An Obsidian plugin that lets you browse the web within Obsidian.
 - [xhcoding/emacs.d](https://github.com/xhcoding/emacs.d) - A simple Emacs config on Windows
 - [lynnux/pop-select](https://github.com/lynnux/pop-select) - Emacs useful tools for windows
 - [fanmingming/live](https://github.com/fanmingming/live) - ✯ 可直连访问的电视/广播图标库与相关工具项目 ✯ 🔕 永久免费 直连访问 完整开源 不断完善的台标 支持IPv4/IPv6双栈访问 🔕
@@ -7335,6 +7345,7 @@
 
 ## privacy 
 
+- [Troray/HarPocket](https://github.com/Troray/HarPocket) - Lightweight, privacy-first browser extension for Firefox & Chromium to capture network requests and export HAR 1.2 files without DevTools. | 轻量级、注重隐私的跨浏览器抓包扩展（Firefox / Chromium），免开开发者工具即可捕获网络请求并导出标准 
 - [cogwheel0/conduit](https://github.com/cogwheel0/conduit) - Native iOS and Android client for Open WebUI, LibreChat, direct OpenAI-compatible and Ollama endpoints, and Hermes agents, with a desktop app for macOS, Windows and Linux.
 - [NetworkOptional/QuietLedger](https://github.com/NetworkOptional/QuietLedger) - QuietLedger is encrypted local-first personal finance software for desktop computers.
 - [VizzleTF/alerse-win](https://github.com/VizzleTF/alerse-win) - Windows builds of Alerse, a free, open-source Arc browser alternative on ungoogled-chromium
@@ -7430,7 +7441,7 @@
 - [affaan-m/ECC](https://github.com/affaan-m/ECC) - The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 - [chethanyadav456/JSON-Downloader](https://github.com/chethanyadav456/JSON-Downloader) - A minimal Chrome extension for downloading JSON data from web pages or URLs with a single click. Features automatic JSON detection with a floating download button and a clean, modern UI. Privacy-focus
 - [vicinaehq/vicinae](https://github.com/vicinaehq/vicinae) - A focused launcher for your desktop - native, fast, extensible
-- [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot) - Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OC
+- [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot) - A free, open-source screenshot tool and screen recorder for Windows and macOS. Take scrolling screenshots, annotate them, and pin them above other windows. Built-in tools include offline OCR and scree
 - [Medvedev91/timeto.me](https://github.com/Medvedev91/timeto.me) - App with goals, checklists, tasks, repetitive tasks, timer, stopwatch, calendar, notes, shortcuts, zen-mode, widgets, pomodoro and 24/7 time tracking. :scream_cat:
 - [iib0011/omni-tools](https://github.com/iib0011/omni-tools) - Self-hosted collection of powerful web-based tools for everyday tasks. No ads, no tracking, just fast, accessible utilities right from your browser!
 - [tehtbl/awesome-note-taking](https://github.com/tehtbl/awesome-note-taking) - A curated list of 100+ awesome note-taking apps, PKM tools & knowledge management software — open source and proprietary. Updated regularly.
@@ -7552,6 +7563,7 @@
 
 ## python 
 
+- [ranggatimotius/duckdb-production-elt-kit](https://github.com/ranggatimotius/duckdb-production-elt-kit) - Benchmarked Python/Pandas ETL vs DuckDB 2.0 SQL Medallion ELT starter kit (14.68M rows in 2 GB cap) with live multi-city GBFS ingestion, multi-target exporters, CI/CD, Docker, and a Power BI PBIP temp
 - [inventree/InvenTree](https://github.com/inventree/InvenTree) - Open Source Inventory Management System
 - [posit-dev/great-tables](https://github.com/posit-dev/great-tables) - Make awesome display tables using Python
 - [bottlesdevs/Bottles](https://github.com/bottlesdevs/Bottles) - Run Windows software and games on Linux
@@ -7619,7 +7631,7 @@
 - [frappe/erpnext](https://github.com/frappe/erpnext) - Free and Open Source Enterprise Resource Planning (ERP)
 - [cunnane/xloil](https://github.com/cunnane/xloil) - xlOil provides framework for interacting with Excel in different programming languages (python & C++ currently)
 - [donkirkby/live-py-plugin](https://github.com/donkirkby/live-py-plugin) - Live coding in Python with PyCharm, Emacs, Sublime Text, or even a browser
-- [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) - 在任意聊天工具中，打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI fe
+- [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) - 在任意聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI fea
 - [gowthamrajk/Web-Development-Guide](https://github.com/gowthamrajk/Web-Development-Guide) - I will add some professional notes and reference tutorials which will be very much useful for freshers and beginners who are very passionate to become a web developer ❤️
 - [pola-rs/polars](https://github.com/pola-rs/polars) - Extremely fast Query Engine for DataFrames, written in Rust
 - [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx) - Open Source AI Platform - AI Chat with advanced features that works with every LLM
@@ -8132,6 +8144,7 @@
 
 ## rust 
 
+- [ThomasRohde/ternlet](https://github.com/ThomasRohde/ternlet) - Ternlet is a Windows browser where you and your AI agent work on the same page. Built with Rust, GPUI, WebView2 and WebMCP.
 - [isboonto/jumpercraft](https://github.com/isboonto/jumpercraft) - Free, offline breadboard designer and Arduino / electronics simulator for teaching: oscilloscope, AC power and three-phase circuits. Runs in the browser or on Windows.
 - [drawnway/drawnway](https://github.com/drawnway/drawnway) - Turn-by-turn navigation that follows the exact route you drew. Rust navigation core, Android app, no ads.
 - [datadrivenconstruction/OpenConstructionDesign](https://github.com/datadrivenconstruction/OpenConstructionDesign) - Open-source CAD-BIM editor where you and your AI build the same model with the same 144 tools: desktop, browser, CLI, MCP, IFC in/out, ERP link.
@@ -8139,13 +8152,14 @@
 - [NetworkOptional/QuietLedger](https://github.com/NetworkOptional/QuietLedger) - QuietLedger is encrypted local-first personal finance software for desktop computers.
 - [Poy-Coder/Trellis](https://github.com/Poy-Coder/Trellis) - Windows 和 macOS 本地优先的多 Agent 工作台，统一跟进会话任务、记忆、长期维护、产物与交接。A local-first desktop hub for AI agents, tasks, memory and handoffs.
 - [Surfire/Lumen](https://github.com/Surfire/Lumen) - Millisecond whole-disk file search, Open/Save Quick Switch, PDF highlight & free offline AI for macOS & Windows — native Rust (MIT).
-- [harlliu/HaroMemory](https://github.com/harlliu/HaroMemory) - Vectorless, Prefix-KV-Cached hierarchical long-term memory engine for AI Agents (Rust, single SQLite file, 886 KB iOS arm64 SDK, native MCP server). Zero vector DB, zero embeddings — 86.7% on LongMemE
+- [harlliu/HaroMemory](https://github.com/harlliu/HaroMemory) - Vectorless, Prefix-KV-Cached hierarchical long-term memory engine for AI Agents (Rust, single SQLite, 886 KB iOS SDK, MCP). Zero vector DB — 89.4% LongMemEval-S (500), 85.5% LoCoMo (1,540),       84x 
 - [847850277/shrimp-memory](https://github.com/847850277/shrimp-memory) - Own Your Memory. Local-first Rust MCP temporal memory server that distills AI coding sessions into versioned, traceable knowledge trees (SQLite / MySQL).
 - [anomalyco/hex](https://github.com/anomalyco/hex) - Local voice dictation for mac, windows and linux
 - [GaMa87/gall](https://github.com/GaMa87/gall) - ⚡ The file manager for keyboard lovers. Find any file in milliseconds, search inside every file, compare code, Excel sheets and photos side by side, see Git status, use Vim keys and undo anything. Mil
 - [yuxino/Mimi](https://github.com/yuxino/Mimi) - 把电脑或麦克风声音转成实时翻译字幕。Live translated subtitles from computer or microphone audio.
 - [sigoden/window-switcher](https://github.com/sigoden/window-switcher) - Easily switch between windows of the same app with Alt+` (Backtick), also switch between apps with Alt+Tab.
 - [CapSoftware/Cap](https://github.com/CapSoftware/Cap) - Open source Loom alternative. Beautiful, shareable screen recordings.
+- [Fantasy1316/deskflow-ddc](https://github.com/Fantasy1316/deskflow-ddc) - Cross-platform desktop app powered by Deskflow and DDC/CI for sharing one monitor, keyboard, and mouse between two computers — with hotkey input switching, edge-crossing, and clipboard sharing for mac
 - [kayfgit/browser](https://github.com/kayfgit/browser) - A keyboard-driven, modal browser for Windows: vim-style hints, tmux-like splits, and three engines (WebView2, Trident and Servo). Written in Rust.
 - [prasenjithiwale/edge-notes](https://github.com/prasenjithiwale/edge-notes) - A notes, tasks, focus and clipboard widget that lives on the edge of your screen. Frosted glass, encrypted, local-only. macOS, Windows, Linux.
 - [flyl1u/fly-island](https://github.com/flyl1u/fly-island) - A lightweight Dynamic Island for Windows. Track AI agent sessions and quotas, handle approvals, and see WeChat, QQ and email alerts. Includes synced lyrics, a file shelf, clipboard history, quick tran
@@ -8155,7 +8169,7 @@
 - [silverstein/minutes](https://github.com/silverstein/minutes) - Open-source, local-first Granola/Otter alternative that Claude Code, Codex, Cursor, and any MCP client can query. Meetings, calls, and voice memos transcribed on-device into markdown you own.
 - [luke-you/tacky-borders](https://github.com/luke-you/tacky-borders) - Customizable borders for Windows 11 and 10
 - [C5H12O5/TextGO](https://github.com/C5H12O5/TextGO) - A customizable text selection popup tool
-- [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) - Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.
+- [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) - Open-source agent for terminal, web, and desktop. Contributions always welcome!
 - [newdee/magpie](https://github.com/newdee/magpie) - Spotlight-style local search for everything you saved and forgot: GitHub stars, local files, images, and bookmarks. Privacy-first, no full-disk scanning, fully on-device.
 - [gnomeria/usbtree](https://github.com/gnomeria/usbtree) - Live USB device tree in your terminal. Rust TUI, no root, no libusb. Full activity metrics on Linux; device tree on macOS/Windows.
 - [zhuonixian/salary-desktop](https://github.com/zhuonixian/salary-desktop) - Desktop salary calculation tool with employee management, OCR attendance, tax & payroll export
@@ -8587,6 +8601,7 @@
 
 ## sql 
 
+- [ranggatimotius/duckdb-production-elt-kit](https://github.com/ranggatimotius/duckdb-production-elt-kit) - Benchmarked Python/Pandas ETL vs DuckDB 2.0 SQL Medallion ELT starter kit (14.68M rows in 2 GB cap) with live multi-city GBFS ingestion, multi-target exporters, CI/CD, Docker, and a Power BI PBIP temp
 - [dolthub/dolt](https://github.com/dolthub/dolt) - Dolt – Git for Data
 - [julien040/anyquery](https://github.com/julien040/anyquery) - One SQL interface for 60+ tools (e.g., GitHub, Notion, Airtable). Plug into any LLM through MCP.
 - [OtterMind/Chat2DB](https://github.com/OtterMind/Chat2DB) - Chat2DB is a free, cross-platform, local-first database client and SQL workspace for developers, DBAs, analysts, and data teams. Connect to 40+ databases, manage data, edit and run SQL, and use your o
@@ -8658,7 +8673,7 @@
 
 ## sqlite 
 
-- [harlliu/HaroMemory](https://github.com/harlliu/HaroMemory) - Vectorless, Prefix-KV-Cached hierarchical long-term memory engine for AI Agents (Rust, single SQLite file, 886 KB iOS arm64 SDK, native MCP server). Zero vector DB, zero embeddings — 86.7% on LongMemE
+- [harlliu/HaroMemory](https://github.com/harlliu/HaroMemory) - Vectorless, Prefix-KV-Cached hierarchical long-term memory engine for AI Agents (Rust, single SQLite, 886 KB iOS SDK, MCP). Zero vector DB — 89.4% LongMemEval-S (500), 85.5% LoCoMo (1,540),       84x 
 - [847850277/shrimp-memory](https://github.com/847850277/shrimp-memory) - Own Your Memory. Local-first Rust MCP temporal memory server that distills AI coding sessions into versioned, traceable knowledge trees (SQLite / MySQL).
 - [infinition/langolier](https://github.com/infinition/langolier) - Local knowledge studio. Index your documents, code, video and voice notes, then get answers with citations from a local or cloud model. Export any assistant as a standalone chatbot.
 - [zhuonixian/salary-desktop](https://github.com/zhuonixian/salary-desktop) - Desktop salary calculation tool with employee management, OCR attendance, tax & payroll export
@@ -8834,7 +8849,7 @@
 
 - [earayu/Mingle](https://github.com/earayu/Mingle) - Bring your agent companion into the chat apps you already use. Runs on your machine, no server.
 - [langbot-app/LangBot](https://github.com/langbot-app/LangBot) - AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Int
-- [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) - 在任意聊天工具中，打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI fe
+- [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) - 在任意聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI fea
 - [telegram-sms/telegram-sms](https://github.com/telegram-sms/telegram-sms) - An SMS-forwarding Robot Running on Your Android Device.
 - [tinode/tindroid](https://github.com/tinode/tindroid) - Tinode chat client application for Android
 - [miranda-ng/miranda-ng](https://github.com/miranda-ng/miranda-ng) - Miranda NG: Next Generation of Miranda IM
@@ -8869,7 +8884,7 @@
 
 ## terminal 
 
-- [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) - Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.
+- [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) - Open-source agent for terminal, web, and desktop. Contributions always welcome!
 - [gnomeria/usbtree](https://github.com/gnomeria/usbtree) - Live USB device tree in your terminal. Rust TUI, no root, no libusb. Full activity metrics on Linux; device tree on macOS/Windows.
 - [pranshuparmar/witr](https://github.com/pranshuparmar/witr) - Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI.
 - [fastapi/typer](https://github.com/fastapi/typer) - Typer, build great CLIs. Easy to code. Based on Python type hints.
@@ -9053,7 +9068,7 @@
 
 ## tui 
 
-- [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) - Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.
+- [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) - Open-source agent for terminal, web, and desktop. Contributions always welcome!
 - [bleachbit/bleachbit](https://github.com/bleachbit/bleachbit) - BleachBit system cleaner for Windows and Linux
 - [gnomeria/usbtree](https://github.com/gnomeria/usbtree) - Live USB device tree in your terminal. Rust TUI, no root, no libusb. Full activity metrics on Linux; device tree on macOS/Windows.
 - [apache/maka](https://github.com/apache/maka) - Apache Maka (Incubating) is a high-performance agent workspace that keeps a complete record of everything it did.
@@ -9204,6 +9219,7 @@
 - [total-typescript/beginners-typescript-tutorial](https://github.com/total-typescript/beginners-typescript-tutorial) - An interactive TypeScript tutorial for beginners
 - [basarat/typescript-book](https://github.com/basarat/typescript-book) - :books: The definitive guide to TypeScript and possibly the best TypeScript book :book:. Free and Open Source 🌹
 - [ObsidianToAnki/Obsidian_to_Anki](https://github.com/ObsidianToAnki/Obsidian_to_Anki) - Script to add flashcards from text/markdown files to Anki
+- [PKM-er/Obsidian-Surfing](https://github.com/PKM-er/Obsidian-Surfing) - An Obsidian plugin that lets you browse the web within Obsidian.
 - [org-roam/org-roam-ui](https://github.com/org-roam/org-roam-ui) - A graphical frontend for exploring your org-roam Zettelkasten
 - [VPKSoft/PasswordKeeper](https://github.com/VPKSoft/PasswordKeeper) - A software to store login information into an encrypted file.
 - [0xGG/crossnote-app](https://github.com/0xGG/crossnote-app) - 📝 Local-first markdown notebook - notes live in your browser or local folders as plain markdown files, synced with in-browser git. No server, no account, works offline.
@@ -9579,6 +9595,8 @@
 
 ## windows 
 
+- [Wlaina/Ifboard](https://github.com/Wlaina/Ifboard) - 手机和电脑通用的中文输入法（Android / Windows / iOS 测试版）。全拼、双拼、滑行输入、盲打纠错，剪贴板、词库和文件加密互通。开源，没有广告，不上传你打的字。
+- [ThomasRohde/ternlet](https://github.com/ThomasRohde/ternlet) - Ternlet is a Windows browser where you and your AI agent work on the same page. Built with Rust, GPUI, WebView2 and WebMCP.
 - [Poy-Coder/Trellis](https://github.com/Poy-Coder/Trellis) - Windows 和 macOS 本地优先的多 Agent 工作台，统一跟进会话任务、记忆、长期维护、产物与交接。A local-first desktop hub for AI agents, tasks, memory and handoffs.
 - [Surfire/Lumen](https://github.com/Surfire/Lumen) - Millisecond whole-disk file search, Open/Save Quick Switch, PDF highlight & free offline AI for macOS & Windows — native Rust (MIT).
 - [yoyohfhf2020-png/dada-ime](https://github.com/yoyohfhf2020-png/dada-ime) - 达达DaDa · 基于小狼毫（Rime / Weasel）的 Windows AI 输入法。拼音候选中译英、中英互译、离线简繁转换，支持本机模型。
@@ -9593,6 +9611,7 @@
 - [01UNCLEDOG01/TokenTracker-Plus](https://github.com/01UNCLEDOG01/TokenTracker-Plus) - Windows/Mac 本地优先的 AI Token 用量追踪桌面端：60 款 AI 工具一键挂账、实时 tok/s、会话拓扑下钻、8 阶热力图、37 家限额卡、95 家福利指南、74 枚离线成就——100% 本地运行，无需账号与 API Key。MIT 开源。Local-first AI token usage tracker for Windows & macOS.
 - [AntonyCorbett/OnlyM](https://github.com/AntonyCorbett/OnlyM) - Simple Media Player (audio, video and images) for use in meetings.
 - [VizzleTF/alerse-win](https://github.com/VizzleTF/alerse-win) - Windows builds of Alerse, a free, open-source Arc browser alternative on ungoogled-chromium
+- [Fantasy1316/deskflow-ddc](https://github.com/Fantasy1316/deskflow-ddc) - Cross-platform desktop app powered by Deskflow and DDC/CI for sharing one monitor, keyboard, and mouse between two computers — with hotkey input switching, edge-crossing, and clipboard sharing for mac
 - [nekoium/Myosotis](https://github.com/nekoium/Myosotis) - Talk is cheap, show them the pic. Screenshot, scribble, and paste into your agent anytime, anywhere, all in a blink.
 - [yetone/magpie](https://github.com/yetone/magpie) - Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
 - [kayfgit/browser](https://github.com/kayfgit/browser) - A keyboard-driven, modal browser for Windows: vim-style hints, tmux-like splits, and three engines (WebView2, Trident and Servo). Written in Rust.
@@ -9668,7 +9687,7 @@
 - [sbroenne/mcp-server-excel](https://github.com/sbroenne/mcp-server-excel) - Automate real Microsoft Excel with AI via MCP Server or CLI — Power Query, DAX, VBA, PivotTables, and charts.
 - [lukehaas/RunJS](https://github.com/lukehaas/RunJS) - RunJS is a JavaScript playground for macOS, Windows and Linux. Write code with instant feedback and access to Node.js and browser APIs.
 - [vicinaehq/vicinae](https://github.com/vicinaehq/vicinae) - A focused launcher for your desktop - native, fast, extensible
-- [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot) - Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OC
+- [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot) - A free, open-source screenshot tool and screen recorder for Windows and macOS. Take scrolling screenshots, annotate them, and pin them above other windows. Built-in tools include offline OCR and scree
 - [Bush2021/chrome_installer](https://github.com/Bush2021/chrome_installer) - Auto-updated Google Chrome offline installers for Windows (Stable/Beta/Dev/Canary, x86/x64/ARM64) with direct links and SHA-256, via GitHub Actions
 - [ring-lang/ring](https://github.com/ring-lang/ring) - A simple, lightweight, flexible, embeddable, portable and multi-paradigm dynamic programming language for developing applications, tools, and domain-specific languages
 - [eythaann/Seelen-UI](https://github.com/eythaann/Seelen-UI) - The Fully Customizable Desktop Environment for Windows 10/11.
